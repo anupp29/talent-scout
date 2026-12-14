@@ -181,6 +181,7 @@ def main() -> None:
                     seniority=seniority.strip() or None,
                     work_mode=work_mode,  # type: ignore[arg-type]
                     currency=currency.strip().upper() or None,
+                    target_postings=50 if replay_mode else None,
                 ),
             }
             with st.spinner("Running Talent Market Scout graph..."):

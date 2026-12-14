@@ -116,6 +116,8 @@ def validate_draft_against_metrics(draft: BriefDraft, placeholder_map: dict[str,
     errors.extend(find_validation_errors(draft.csm_campaign_note, allowed_keys, extra_tokens))
     for ins in draft.insights:
         errors.extend(find_validation_errors(ins.statement_template, allowed_keys, extra_tokens))
+        if ins.caveat:
+            errors.extend(find_validation_errors(ins.caveat, allowed_keys, extra_tokens))
     return errors
 
 
@@ -293,7 +295,7 @@ def validate_brief_node(state: ScoutState) -> dict[str, Any]:
             confidence=conf_map[ins.category],
             posting_count=count_map[ins.category],
             posting_ids=ids_map[ins.category],
-            caveat=ins.caveat,
+            caveat=_render_template(ins.caveat, placeholder_map) if ins.caveat else None,
         )
         for ins in draft.insights
     ]

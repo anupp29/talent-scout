@@ -638,3 +638,41 @@ def test_streamlit_app_imports_and_compiles():
     g, cp, st_store = mod.get_scout_runtime()
     assert g is not None and cp is not None and st_store is not None
 
+
+def test_caveat_placeholders_are_rendered(tmp_path: Path):
+    def caveat_structured(schema: type, text: str) -> Any:
+        if schema is BriefDraft:
+            return BriefDraft(
+                summary_template="Market for {role} in {location} has {relevant_count} relevant roles.",
+                insights=[
+                    BriefInsightDraft(
+                        id="c",
+                        category="compensation",
+                        metric_key="salary_band",
+                        statement_template="Pay spans {salary_band_text}.",
+                        caveat="Disclosure rate is {salary_disclosure_rate_pct}.",
+                    ),
+                    BriefInsightDraft(id="d", category="demand", metric_key="relevant_count", statement_template="{relevant_count} roles."),
+                    BriefInsightDraft(id="s", category="skills", metric_key="top_skills", statement_template="{top_skill_1}."),
+                ],
+                jd_next_step="Lead with {suggested_title}.",
+                csm_campaign_note="Use {suggested_title}.",
+                outlook_reason_template="{outlook_label} market.",
+            )
+        return _default_structured(schema, text)
+
+    graph, _, _ = build_graph(llm_override=StubLLM(caveat_structured), output_dir=tmp_path)
+    tokens = set_replay_override(replay=True)
+    try:
+        res = graph.invoke(
+            {"user_id": "cav", "request": RawRequest(role="Data Analyst", location="Bangalore")},
+            config={"configurable": {"thread_id": "t_caveat"}},
+        )
+    finally:
+        clear_replay_override(tokens)
+
+    comp = next(i for i in res["brief"].insights if i.id == "c")
+    assert comp.caveat is not None
+    assert "{" not in comp.caveat
+    assert "%" in comp.caveat
+
