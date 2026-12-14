@@ -1,0 +1,28 @@
+# Secrets & local state (NEVER commit)
+.env
+.scout_store.json
+
+# Assessment document (prohibited in public repo by assessment rules)
+Joveo_Talent_Agent_Assessment.pdf
+
+# Generated run outputs (keep samples/ tracked)
+outputs/
+
+# Python / Virtualenv / Caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Streamlit / OS / Editor
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
