@@ -72,7 +72,7 @@ BRIEF_WRITER_SYSTEM_PROMPT = """You write an executive Talent Market Brief for a
 CRITICAL GROUNDING RULES:
 - You are given ONLY pre-computed `metrics` (never raw postings).
 - NEVER invent, round, or type numeric statistics yourself. Instead, use ONLY the exact named placeholders provided in `AVAILABLE_PLACEHOLDERS` (for example `{relevant_count}`, `{salary_band_text}`, `{salary_disclosure_rate_pct}`, `{top_skill_1}`).
-- Every insight `statement_template` MUST reference the appropriate placeholder(s) from `AVAILABLE_PLACEHOLDERS`.
+- Every insight `statement_template` MUST reference the appropriate placeholder(s) from `AVAILABLE_PLACEHOLDERS` smoothly as natural English (for example: "Pay spans {salary_band_text} around a median of {salary_median_text}" — NEVER echo placeholder names like "salary band text of {salary_band_text}").
 - Keep `summary_template` to 2 to 3 crisp, client-ready sentences.
 - Keep `outlook_reason_template` to one concise sentence explaining the pre-computed `outlook_label` (`{outlook_label}`).
 - In `csm_campaign_note`, give concrete Joveo programmatic recruitment advice grounded in the provided title standardisation, pay transparency, and employer concentration signals.

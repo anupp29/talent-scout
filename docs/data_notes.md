@@ -10,7 +10,8 @@ Verified empirically before building the full graph so thresholds, field mapping
 - **India salary disclosure & period:** In the Bangalore Data Analyst sample (50 postings), **26/50 (52%)** carried stated non-predicted salaries (`salary_is_predicted == "0"`), quoted in **annual INR** (e.g., `800000–1000000`, `1200000–1600000`).
 - **Description snippet length:** Truncated at **500 chars max** (`min=126`, `median=500`, `max=500`). This confirmed that skill extraction counts are conservative lower bounds and motivated calibrating `Hard to fill` snippet stringency to `>= 5` skills rather than `>= 10`.
 - **Duplicate rate:** In the single 50-posting Bangalore sample, deterministic normalisation removed **6 duplicates (12%)**, leaving 44 unique postings.
-- **Rate limit / quota discipline:** Free evaluation credentials are treated conservatively (`10`-call recon budget); replay mode (`fixtures/`) allows offline testing and reproducible demos without consuming quota.
+- **US comparison (`fixtures/adzuna_us_software_engineer_austin_p1.json`):** `api_total_matches=1084`, 50 returned. Crucially, **40/50 (80%)** carried `salary_is_predicted: "1"` (algorithmic guesses like `140629.72`), and only **10/50 (20%)** were employer-stated (`"0"`). Search results also contained noisy keyword matches (`Mechanical Engineer`, `Product Manager`), empirically proving why `salary_is_predicted` exclusion and per-posting LLM relevance filtering before `check_sufficiency` are essential.
+- **Rate limit / quota discipline:** Free evaluation credentials are treated conservatively (`10`-call recon budget; 2 calls used for IN & US recon fixtures, 8 reserved); replay mode (`fixtures/`) allows offline testing and reproducible demos without consuming quota.
 
 ## 2. Keyless Public Fallback Sources (`T1.3`)
 - **Remotive (`https://remotive.com/api/remote-jobs`):** HTTP 200, clean JSON (`jobs`), remote-only listings, no `api_total_matches`, sparse/unstructured salary strings.

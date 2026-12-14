@@ -1,0 +1,370 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, TX",
+  "summary": "The market for Software Engineer in Austin, TX reflects a Competitive hiring landscape driven by active employers. Evidence is based on 25 relevant postings fetched from adzuna.",
+  "insights": [
+    {
+      "id": "demand_volume",
+      "category": "demand",
+      "statement": "We observed 25 relevant active postings across 15 distinct employers, with Oracle (6 postings) leading hiring volume.",
+      "confidence": "Medium",
+      "posting_count": 25,
+      "posting_ids": [
+        "6003322343",
+        "6003005635",
+        "6002985313",
+        "6002820494",
+        "6002718685",
+        "6002718639",
+        "6002718616",
+        "6002718582",
+        "6002718465",
+        "6002718407",
+        "6002709254",
+        "6002709246",
+        "6002709028",
+        "6002708715",
+        "6002708624",
+        "6002708042",
+        "6002707984",
+        "6002705421",
+        "6002637874",
+        "6002609347",
+        "6002542882",
+        "6002445282",
+        "6002443309",
+        "6002442420",
+        "6002442083"
+      ],
+      "caveat": "Confidence is medium due to limited sample size."
+    },
+    {
+      "id": "compensation_band",
+      "category": "compensation",
+      "statement": "Pay spans USD 150,575 to USD 213,000 / annual around a median of USD 156,000, with a salary disclosure rate of 20.0%.",
+      "confidence": "Low",
+      "posting_count": 5,
+      "posting_ids": [
+        "6003322343",
+        "6002609347",
+        "6002985313",
+        "6002445282",
+        "6002637874"
+      ],
+      "caveat": "Confidence is low due to limited salary disclosures."
+    },
+    {
+      "id": "top_skills",
+      "category": "skills",
+      "statement": "Key technical competencies appearing in active listings include Java (12%), Appian (8%), and Angular (4%).",
+      "confidence": "Medium",
+      "posting_count": 25,
+      "posting_ids": [
+        "6003322343",
+        "6003005635",
+        "6002985313",
+        "6002820494",
+        "6002718685",
+        "6002718639",
+        "6002718616",
+        "6002718582",
+        "6002718465",
+        "6002718407",
+        "6002709254",
+        "6002709246",
+        "6002709028",
+        "6002708715",
+        "6002708624",
+        "6002708042",
+        "6002707984",
+        "6002705421",
+        "6002637874",
+        "6002609347",
+        "6002542882",
+        "6002445282",
+        "6002443309",
+        "6002442420",
+        "6002442083"
+      ],
+      "caveat": "Confidence is medium due to varying skill mentions across postings."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Java Developer",
+    "suggested_title_posting_count": 1,
+    "salary_band_available": true,
+    "salary_band_text": "USD 150,575 to USD 213,000 / annual",
+    "salary_p25": 150575.0,
+    "salary_median": 156000.0,
+    "salary_p75": 213000.0,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "top_skills_to_lead_with": [
+      "Java",
+      "Appian",
+      "Angular",
+      "LeetCode",
+      "AWS"
+    ],
+    "csm_campaign_takeaways": "Given fragmented titles and concentrated publisher competition where top employers hold a significant market share, anchor campaigns on Java Developer and leverage programmatic bids to capture high intent traffic.",
+    "practical_next_step": "Refine job descriptions to prominently feature core requirements and clear compensation details to attract top tier talent."
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "The market is classified as Competitive based on recent employer posting velocity and competitive concentration.",
+    "demand_pressure_score": 0,
+    "stringency_score": 2
+  },
+  "metrics": {
+    "api_total_matches": 1084,
+    "postings_fetched": 50,
+    "postings_deduped": 50,
+    "postings_analysed": 50,
+    "relevant_count": 25,
+    "duplicate_rate": 0.0,
+    "within_7d_count": 25,
+    "within_7d_share": 1.0,
+    "within_14d_count": 25,
+    "within_14d_share": 1.0,
+    "within_30d_count": 25,
+    "within_30d_share": 1.0,
+    "median_age_days": 1.0,
+    "distinct_employers": 15,
+    "top_employers": [
+      {
+        "name": "Oracle",
+        "count": 6,
+        "share": 0.24
+      },
+      {
+        "name": "Deloitte",
+        "count": 5,
+        "share": 0.2
+      },
+      {
+        "name": "NVIDIA",
+        "count": 2,
+        "share": 0.08
+      },
+      {
+        "name": "SynergisticIT",
+        "count": 1,
+        "share": 0.04
+      },
+      {
+        "name": "Schneider Electric",
+        "count": 1,
+        "share": 0.04
+      },
+      {
+        "name": "Confidential",
+        "count": 1,
+        "share": 0.04
+      },
+      {
+        "name": "Cirrus Logic",
+        "count": 1,
+        "share": 0.04
+      },
+      {
+        "name": "Charles Schwab",
+        "count": 1,
+        "share": 0.04
+      },
+      {
+        "name": "CrowdStrike",
+        "count": 1,
+        "share": 0.04
+      },
+      {
+        "name": "Accenture",
+        "count": 1,
+        "share": 0.04
+      }
+    ],
+    "top_3_employer_share": 0.52,
+    "disclosed_salary_count": 5,
+    "predicted_only_salary_count": 20,
+    "unclassifiable_salary_count": 0,
+    "salary_outliers_excluded": 0,
+    "salary_disclosure_rate": 0.2,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "salary_p25": 150575.0,
+    "salary_median": 156000.0,
+    "salary_p75": 213000.0,
+    "salary_spread": 0.4002,
+    "fx_converted": false,
+    "fx_note": null,
+    "top_skills": [
+      {
+        "name": "Java",
+        "category": "technical",
+        "count": 3,
+        "share": 0.12
+      },
+      {
+        "name": "Appian",
+        "category": "technical",
+        "count": 2,
+        "share": 0.08
+      },
+      {
+        "name": "Angular",
+        "category": "technical",
+        "count": 1,
+        "share": 0.04
+      },
+      {
+        "name": "LeetCode",
+        "category": "technical",
+        "count": 1,
+        "share": 0.04
+      },
+      {
+        "name": "AWS",
+        "category": "tool",
+        "count": 1,
+        "share": 0.04
+      }
+    ],
+    "median_skills_per_posting": 0.0,
+    "senior_share": 0.68,
+    "top_titles": [
+      {
+        "title": "Java Developer",
+        "count": 1,
+        "share": 0.04
+      },
+      {
+        "title": "Sr. Java Developer",
+        "count": 1,
+        "share": 0.04
+      },
+      {
+        "title": "AI Platform Engineer",
+        "count": 1,
+        "share": 0.04
+      },
+      {
+        "title": "Senior Data Engineer",
+        "count": 1,
+        "share": 0.04
+      },
+      {
+        "title": "Senior Backend Engineer",
+        "count": 1,
+        "share": 0.04
+      }
+    ],
+    "suggested_title": "Java Developer",
+    "suggested_title_count": 1,
+    "csm_signals": {
+      "title_standardisation_share": 0.12,
+      "title_standardisation_note": "Fragmented job titles (12% across top 3 titles): anchor on 'Java Developer' rather than creative internal titles to maximise click-through on publishers.",
+      "pay_transparency_note": "Low pay transparency (20% disclosed): publishing a P25-P75 salary band differentiates the ad across boards and improves apply-start conversion.",
+      "competition_velocity_note": "Concentrated publisher competition (top 3 employers hold 52% of ads; 100% posted in last 7 days): sharpen skills-first JD hooks and monitor CPC bids."
+    },
+    "demand_pressure_score": 0,
+    "stringency_score": 2,
+    "outlook_label": "Competitive",
+    "demand_confidence": "Medium",
+    "compensation_confidence": "Low",
+    "skills_confidence": "Medium",
+    "data_source": "adzuna",
+    "relevant_posting_ids": [
+      "6003322343",
+      "6003005635",
+      "6002985313",
+      "6002820494",
+      "6002718685",
+      "6002718639",
+      "6002718616",
+      "6002718582",
+      "6002718465",
+      "6002718407",
+      "6002709254",
+      "6002709246",
+      "6002709028",
+      "6002708715",
+      "6002708624",
+      "6002708042",
+      "6002707984",
+      "6002705421",
+      "6002637874",
+      "6002609347",
+      "6002542882",
+      "6002445282",
+      "6002443309",
+      "6002442420",
+      "6002442083"
+    ],
+    "salary_posting_ids": [
+      "6003322343",
+      "6002609347",
+      "6002985313",
+      "6002445282",
+      "6002637874"
+    ]
+  },
+  "run_notes": {
+    "questions_asked": [
+      "Which engineering discipline are you hiring for?",
+      "Should we search across all of Texas or focus on a specific metro?"
+    ],
+    "answers_given": [
+      "Software Engineer",
+      "Austin, TX"
+    ],
+    "preferences_applied": {},
+    "data_source": "adzuna",
+    "api_total_matches": 1084,
+    "postings_fetched": 50,
+    "postings_deduplicated": 50,
+    "postings_analysed": 50,
+    "relevant_postings": 25,
+    "batches_failed": 0,
+    "retries_used": 0,
+    "broadening_steps": [],
+    "assumptions": [
+      "User specified Software Engineer discipline",
+      "User narrowed location to Austin, TX"
+    ],
+    "tool_errors": [],
+    "conversions_applied": [
+      "All disclosed salaries normalised to annual figures (hourly*2080, daily*260, weekly*52, monthly*12)."
+    ],
+    "nodes_visited": [
+      "intake",
+      "assess_clarity",
+      "ask_user",
+      "apply_answers",
+      "plan_search",
+      "fetch_agent",
+      "fetch_tools",
+      "fetch_agent",
+      "normalise_dedupe",
+      "extract_batch_0",
+      "extract_batch_1",
+      "check_sufficiency",
+      "compute_metrics",
+      "write_brief",
+      "validate_brief",
+      "write_brief",
+      "validate_brief"
+    ],
+    "token_usage": {
+      "input_tokens": 13567,
+      "output_tokens": 5509,
+      "total_tokens": 19076,
+      "estimated_cost_usd": 0.017842,
+      "llm_calls": 8
+    },
+    "limitations": [
+      "Job postings measure active ad demand, not candidate supply; hiring outlook is a heuristic.",
+      "Adzuna descriptions are truncated (~500-char) snippets, so extracted skill counts are conservative lower bounds.",
+      "Sample analysed (50 postings) is a subset of total API matches (1084).",
+      "Excluded 20 Adzuna-predicted salary estimates from compensation bands."
+    ]
+  }
+}

@@ -17,6 +17,7 @@ class RawRequest(BaseModel):
     seniority: str | None = Field(default=None)
     work_mode: Literal["remote", "hybrid", "onsite", "any"] = Field(default="any")
     currency: str | None = Field(default=None)
+    target_postings: int | None = Field(default=None, ge=10, le=400)
     free_text: str | None = Field(default=None)
 
 

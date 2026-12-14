@@ -53,6 +53,7 @@ def run_cli(
     seniority: str | None = None,
     work_mode: str = "any",
     currency: str | None = None,
+    target_postings: int | None = None,
     user_id: str = "default_csm",
     review_plan: bool = False,
     replay: bool = False,
@@ -73,6 +74,7 @@ def run_cli(
             seniority=seniority,
             work_mode=work_mode,  # type: ignore[arg-type]
             currency=currency,
+            target_postings=target_postings,
         ),
     }
 
@@ -96,6 +98,7 @@ def main() -> None:
     parser.add_argument("--seniority", default=None, help="Optional seniority filter")
     parser.add_argument("--work-mode", default="any", choices=["any", "remote", "hybrid", "onsite"])
     parser.add_argument("--currency", default=None, help="Optional target currency (e.g., INR, USD)")
+    parser.add_argument("--target-postings", type=int, default=None, help="Optional target postings override (10-400)")
     parser.add_argument("--user-id", default="default_csm", help="User ID for LangGraph Store preferences")
     parser.add_argument("--review-plan", action="store_true", help="Enable second pause to review search plan")
     parser.add_argument("--replay", action="store_true", help="Replay Adzuna fixtures offline without API calls")
@@ -110,6 +113,7 @@ def main() -> None:
         seniority=args.seniority,
         work_mode=args.work_mode,
         currency=args.currency,
+        target_postings=args.target_postings,
         user_id=args.user_id,
         review_plan=args.review_plan,
         replay=args.replay,

@@ -60,7 +60,7 @@ def make_chat_model(model_spec: str = PRIMARY_MODEL) -> Any:
     kwargs: dict[str, Any] = {
         "model": model_id,
         "timeout": LLM_TIMEOUT_SECONDS,
-        "max_retries": 2,
+        "max_retries": 1,
     }
     if "2.5-flash" not in model_id:
         kwargs["temperature"] = LLM_TEMPERATURE

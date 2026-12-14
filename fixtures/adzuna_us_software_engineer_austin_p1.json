@@ -1,0 +1,1679 @@
+{
+  "results": [
+    {
+      "redirect_url": "https://www.adzuna.com/details/6003322343?utm_medium=api&utm_source=fc2b069c",
+      "contract_time": "full_time",
+      "company": {
+        "display_name": "SynergisticIT",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "description": "The Last Resort That Actually Works: When Every Other Path Did not You Have Already Tried the Usual Advice You rewrote the resume. You networked. You applied daily. You took a cheaper bootcamp. You used a staffing firm. You practiced on LeetCode at midnight. You still are not hired\u2014or you get interviews and lose them. for the jobseeker who is out of tactics: recent graduates, people who cannot get interviews, people who fail interviews, caregivers back from family leave, career-gap candidates, \u2026",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_is_predicted": "0",
+      "id": "6003322343",
+      "longitude": -97.741701,
+      "latitude": 30.271158,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMzMyMjM0MyIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.iU0aCrVxmg4Yk7wM3NsNj0eLtW-kUAdr5vP0EU1yy2E",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Junior Software Engineer (Microservices)/Junior Machine Learning Engineer \u2013 Remote",
+      "salary_min": 82000,
+      "salary_max": 136000,
+      "created": "2026-12-14T02:01:56Z"
+    },
+    {
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Tom Green & Company Engineers"
+      },
+      "title": "Mechanical Engineer \u2013 HVAC & Plumbing (MEP)",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMzIxNTE0NSIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.D2_uridknIG6aghsEW9-Xlun6uU-0shA9a1UDUxN2iE",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Camp Mabry"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Camp Mabry, Travis County"
+      },
+      "latitude": 30.346116,
+      "redirect_url": "https://www.adzuna.com/land/ad/6003215145?se=9MjEFq738RGTMsiKHBEEOA&utm_medium=api&utm_source=fc2b069c&v=B5428E8FB1A51889D4108639F38099B6D02B5C45",
+      "longitude": -97.767616,
+      "created": "2026-12-13T23:58:37Z",
+      "salary_max": 160000,
+      "id": "6003215145",
+      "category": {
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs"
+      },
+      "salary_is_predicted": "0",
+      "salary_min": 110000,
+      "description": "Tom Green & Company Engineers seeks an MEP Mechanical Engineer to design HVAC, plumbing, and related mechanical systems for transportation, utilities, land development, and municipal projects across Texas. In this collaborative, client-focused role, you will perform load calculations, equipment selection, and system layout; prepare drawings and specifications; and support field work, site visits, and construction administration. Work closely with civil and other disciplines, benefit from mentor\u2026"
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/land/ad/6003130244?se=9MjEFq738RGTMsiKHBEEOA&utm_medium=api&utm_source=fc2b069c&v=6D0432C368A718CB05741D9E70D1220AE7E32DCA",
+      "latitude": 30.272921,
+      "company": {
+        "display_name": "KRUSH Tech Inc",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Product Manager",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMzEzMDI0NCIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.CV4Vn96DETIy5UskjQeBRx_3v_JtdjdKWJU4aFga5wQ",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "category": {
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs"
+      },
+      "salary_is_predicted": "1",
+      "salary_min": 140629.72,
+      "description": "Job Description Job Description ABOUT THE TEAM KRUSH Tech is an international technology company developing advanced hardware solutions for defense, aerospace, communications, and autonomous systems. We're launching our U.S. operations from the ground up, building a next-generation, vertically integrated aerospace organization focused on advanced uncrewed aircraft systems (UAS), autonomy, and sensing technologies for the U.S. market and strategic partners. Our teams work across RF, embedded sys\u2026",
+      "longitude": -97.744386,
+      "created": "2026-12-13T22:59:27Z",
+      "salary_max": 140629.72,
+      "id": "6003130244"
+    },
+    {
+      "category": {
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs"
+      },
+      "salary_is_predicted": "1",
+      "salary_min": 94005.35,
+      "description": "Job Description Job Description About the Role We are looking for a Self-Driving Systems Specialist (SDS Specialist) to support the diagnostics, calibration, configuration, and technical readiness of self-driving systems used in autonomous vehicles and robotaxi fleets across North America. The SDS Specialist focuses on the technology layer of autonomous mobility: sensors, compute systems, software configurations, autonomous driving hardware, system diagnostics, calibration procedures, and techn\u2026",
+      "longitude": -97.744386,
+      "created": "2026-12-13T22:57:54Z",
+      "salary_max": 94005.35,
+      "id": "6003121939",
+      "redirect_url": "https://www.adzuna.com/land/ad/6003121939?se=9MjEFq738RGTMsiKHBEEOA&utm_medium=api&utm_source=fc2b069c&v=E95297AF6B2C984ADE5270BCD65939D0D579BCDB",
+      "latitude": 30.272921,
+      "title": "Self-Driving Systems Specialist (SDS Specialist)",
+      "company": {
+        "display_name": "TSMG",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAzMTIxOTM5In0.Q21rtv7pE3uoXtwsVLECvRF2t5TVcjvZmHipOS89B1c"
+    },
+    {
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_is_predicted": "1",
+      "description": "Position: System Application Engineer - Building Controls Location: Austin, TX, This Application Engineer is independent and decisive. They are highly skilled and an expert building automation system programmer. They are passionate about driving innovation in the field of building automation. As an Application Engineer, a typical day for you might include: Expertise in Tridium Niagara, Schneider Electric Ecostruxure Building operation system, Siemens Building automation system or Johnson Contro\u2026",
+      "longitude": -97.74916,
+      "id": "6003005635",
+      "redirect_url": "https://www.adzuna.com/details/6003005635?utm_medium=api&utm_source=fc2b069c",
+      "company": {
+        "display_name": "Schneider Electric",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "salary_min": 110237.2,
+      "created": "2026-12-13T20:21:57Z",
+      "salary_max": 110237.2,
+      "latitude": 30.22015,
+      "title": "Building Automation Engineer II, Software",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMzAwNTYzNSIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.EIVec86CM7a_RYqq_AOw5PX_-hcO_ar9US1Jnh1DNPE",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Travis Heights, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Travis Heights"
+        ]
+      }
+    },
+    {
+      "created": "2026-12-13T19:59:34Z",
+      "salary_max": 176800,
+      "salary_min": 135200,
+      "title": "Java Developer",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjk4NTMxMyIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.71E3qLd5q5iUG7jORq_CgUmHGkalnxj4n4n2bh1Zm-M",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "latitude": 30.2847,
+      "longitude": -97.74138,
+      "id": "6002985313",
+      "salary_is_predicted": "0",
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "description": "Onsite Austin or Dallas, TX CW to FTE conversion after 6-8 months (potential). Ideal candidate will not require visa sponsorship Key Responsibilities Understand business requirements, research potential solutions, evaluate available options, and recommend the most suitable solutions based on business needs and technical considerations. Identify gaps and proactively address risks related to delivery, scalability, performance, security, compliance, and operational readiness. Recommend appropriate\u2026",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Confidential"
+      },
+      "contract_time": "full_time",
+      "redirect_url": "https://www.adzuna.com/details/6002985313?utm_medium=api&utm_source=fc2b069c"
+    },
+    {
+      "latitude": 30.272921,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjgyMDQ5NCIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.VumFOHcZD89gTD0xzU-VabQg85GudGUyApF2yc0SvwU",
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "title": "AI Platform Engineer",
+      "salary_min": 115592.84,
+      "salary_max": 115592.84,
+      "created": "2026-12-13T14:35:08Z",
+      "redirect_url": "https://www.adzuna.com/details/6002820494?utm_medium=api&utm_source=fc2b069c",
+      "contract_time": "full_time",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Cirrus Logic"
+      },
+      "description": "Austin, Texas Hardware & Software \u2013 Hardware / Full Time / Hybrid For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions for the world's top consumer brands. Cirrus Logic is also known for its award-winning culture, which was built on a foundation of inclusion and fairness, meaningful community engagement, and delivering enjoyable employee experiences at ev\u2026",
+      "salary_is_predicted": "1",
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "id": "6002820494",
+      "longitude": -97.744386
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNzE4Njg1In0.5yEqMqn3BxYq09ENLyk9--Kr4KKZ06aCtlMYFj42V0o",
+      "company": {
+        "display_name": "Oracle",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Principal Application Software Engineer (IC4) - Clinical AI Product, Oracle Health",
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002718685?utm_medium=api&utm_source=fc2b069c",
+      "id": "6002718685",
+      "salary_max": 237171.16,
+      "created": "2026-12-13T11:53:36Z",
+      "longitude": -97.764294,
+      "description": "Job Description We're hiring a Principal Application Software Engineer to help build a clinical AI product that enables clinicians to find and review relevant patient information in their EHR workflows. You'll lead technical design and delivery across the applications, APIs, integrations, and cloud services that support the product on Oracle Cloud Infrastructure (OCI). This is a hands-on individual contributor role. You'll write and review code, guide technical decisions across teams, and own c\u2026",
+      "salary_min": 237171.16,
+      "salary_is_predicted": "1",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      }
+    },
+    {
+      "title": "Manager, Platform Software Engineering",
+      "company": {
+        "display_name": "Oracle",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNzE4NjM5In0.Hfbb0qq_oFaG4O7SZWG2WD_3Yjqex5rZAWdB_CI56hw",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "redirect_url": "https://www.adzuna.com/details/6002718639?utm_medium=api&utm_source=fc2b069c",
+      "latitude": 30.291229,
+      "longitude": -97.764294,
+      "created": "2026-12-13T11:53:34Z",
+      "salary_max": 149598.66,
+      "id": "6002718639",
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "salary_is_predicted": "1",
+      "salary_min": 149598.66,
+      "description": "Job Description Manages a platform team's operational outcomes; provides technical/functional leadership for Region Build automation. Ensures adherence to compatibility, rollout, and security standards; resolves moderately complex cross-service issues. Guides team-level observability, capacity planning, and resilience improvements. Communicates scope and trade-offs to related teams; tracks platform adoption and developer experience within the team's remit. Responsibilities Key Responsibilities \u2026"
+    },
+    {
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002718616?utm_medium=api&utm_source=fc2b069c",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Oracle"
+      },
+      "title": "Intern Conversion - Application Software Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjcxODYxNiIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.oPN1JxkSZggER3i7b6g-JuhBAIvl3JWpTDXSr9eo0-4",
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "salary_is_predicted": "1",
+      "salary_min": 95813.2,
+      "description": "Job Description This FTE conversion requisition is ONLY for Oracle PD interns to be rehired for full-time roles. New College Grad Role intended for prior Oracle Interns completing their Bachelor's degree by July 2027, or who graduated within 12 months prior to the designated cohort start date. Oracle is not in a position now, nor in the future, to offer US immigration sponsorship for this role which includes, but is not limited to, support of H-1B, TN, O-1, green card or F-1 e.g. OPT, CPT, I-20\u2026",
+      "longitude": -97.764294,
+      "created": "2026-12-13T11:53:33Z",
+      "salary_max": 95813.2,
+      "id": "6002718616"
+    },
+    {
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002718582?utm_medium=api&utm_source=fc2b069c",
+      "company": {
+        "display_name": "Oracle",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Intern Conversion - Platform Software Engineer",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjcxODU4MiIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.TzxUA8qKPYS4y6oWIeJhAoxEE0EF6ZHn2r2FcpyksEs",
+      "salary_is_predicted": "1",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "description": "Job Description This FTE conversion requisition is ONLY for Oracle PD interns to be rehired for full-time roles. New College Grad Role intended for prior Oracle Interns completing their Bachelor's degree by July 2027, or who graduated within 12 months prior to the designated cohort start date. Oracle is not in a position now, nor in the future, to offer US immigration sponsorship for this role which includes, but is not limited to, support of H-1B, TN, O-1, green card or F-1 e.g. OPT, CPT, I-20\u2026",
+      "salary_min": 91489.35,
+      "created": "2026-12-13T11:53:31Z",
+      "longitude": -97.764294,
+      "id": "6002718582",
+      "salary_max": 91489.35
+    },
+    {
+      "longitude": -97.764294,
+      "created": "2026-12-13T11:53:31Z",
+      "salary_max": 263323.4,
+      "id": "6002718583",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "salary_is_predicted": "1",
+      "salary_min": 263323.4,
+      "description": "Job Description Key Responsibilities Technical Management and Execution - Technical Management: - Leads the delivery of products or services, implementing all third party, security, export, accessibility, and legal compliance requirements. - Leverages technical knowledge to identify risks, manage scope, estimate program timelines, request feasibility, testing requirements, and determine appropriate resources. - Manages cross-functional response of one or more teams to critical security escalati\u2026",
+      "title": "Director, Program Management",
+      "company": {
+        "display_name": "Oracle",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjcxODU4MyIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.k1-ooEy1IxuxPzFeYu39TUCS-PJyGgCo7K0MSBDvsDA",
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002718583?utm_medium=api&utm_source=fc2b069c"
+    },
+    {
+      "salary_min": 224258.94,
+      "description": "Job Description As Oracle Cloud Infrastructure (OCI) continues its rapid expansion, we are seeking a skilled Software Engineer to join our newly established Cloud Performance Organization. This team plays a key role in addressing service inefficiencies, reducing cloud expenses, improving customer experience, and ensuring scalability. Your work will focus on optimizing the performance of OCI's critical components, internal tools, and applications while fostering a culture of performance engineer\u2026",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "salary_is_predicted": "1",
+      "salary_max": 224258.94,
+      "id": "6002718465",
+      "longitude": -97.764294,
+      "created": "2026-12-13T11:53:26Z",
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002718465?utm_medium=api&utm_source=fc2b069c",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjcxODQ2NSIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.k4c_46b_TMVLp767qLJxc-IeVQwTGV7PBWXlof1uNPA",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ]
+      },
+      "title": "Principal Core Infrastructure Engineer",
+      "company": {
+        "display_name": "Oracle",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      }
+    },
+    {
+      "salary_max": 87225.6,
+      "id": "6002718464",
+      "longitude": -97.764294,
+      "created": "2026-12-13T11:53:26Z",
+      "salary_min": 87225.6,
+      "description": "Job Description Work with a world class team to support cutting edge Oracle technology. As a member of the Oracle Health Applications & Instructure Support organization, your focus as a System Engineer II is to deliver post-sales Tier 3 support and solutions to the Oracle customer base while serving as an advocate for customer needs. This involves resolving post-sales technical customer inquiries via phone and electronic means, as well as investigating technical issues regarding the use of and \u2026",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "salary_is_predicted": "1",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjcxODQ2NCIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.tshFVJbZ3rzIGPmw6L4JA4Htr0AjJg81IHd2uSCEH58",
+      "title": "Support Engineer 2",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Oracle"
+      },
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002718464?utm_medium=api&utm_source=fc2b069c"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNzE4NDA3In0.C7xsIkH7EwqGjf6Pz3FpAsM9Fe1PWPt7cYQ8oqkx5UY",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Oracle"
+      },
+      "title": "Principal Platform Software Engineer",
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002718407?utm_medium=api&utm_source=fc2b069c",
+      "id": "6002718407",
+      "salary_max": 174305.61,
+      "created": "2026-12-13T11:53:24Z",
+      "longitude": -97.764294,
+      "description": "Job Description The Full Stack Developer designs, enhances, and supports applications and platform services across frontend, backend, and database components. The role combines hands-on software development with technical program management, data science and analytics, reporting, automation, and AI transformation. The developer works with AI tools and platforms to improve software development and program delivery, and helps deliver reliable, compatible platform changes under moderate supervisio\u2026",
+      "salary_min": 174305.61,
+      "salary_is_predicted": "1",
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      }
+    },
+    {
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002714218?utm_medium=api&utm_source=fc2b069c",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "IBM"
+      },
+      "title": "Data Science and AI Intern - Austin 2027",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNzE0MjE4In0.zuuW2AylU6UOCy4mPFfT7F-YrJEm3Q_0MpZBFlGLeI4",
+      "salary_is_predicted": "1",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "description": "Introduction At IBM, work is more than a job - it's a calling: To build. To design. To code. To consult. To think along with clients and sell. To make markets. To invent. To collaborate. Not just to do something better, but to attempt things you've never thought possible. Are you ready to lead in this new era of technology and solve some of the world's most challenging problems? If so, lets talk Your role and responsibilities We are seeking a motivate Intern to join our AI and Data Science deve\u2026",
+      "salary_min": 86189.41,
+      "created": "2026-12-13T11:49:57Z",
+      "longitude": -97.764294,
+      "id": "6002714218",
+      "salary_max": 86189.41
+    },
+    {
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002711555?utm_medium=api&utm_source=fc2b069c",
+      "location": {
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ]
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjcxMTU1NSIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.Vzq7JjtuLH4RHWdh5GOrw4u-88KiRZNHkeLix8PhRG0",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "GAP Solutions Inc"
+      },
+      "title": "Biology/Public Health Surveillance SI Specialist",
+      "salary_min": 88132.67,
+      "description": "Position Objective: The Biology/Public Health Surveillance SI Specialist will support the next generation of public health analytics by applying biological and public health surveillance expertise to SI-enabled solutions. You'll partner with epidemiologists, public health scientists, data scientists, SI engineers, software engineers, and business analysts to evaluate, develop, and operationalize SI capabilities that strengthen disease surveillance, situational awareness, and public health decis\u2026",
+      "category": {
+        "label": "Scientific & QA Jobs",
+        "tag": "scientific-qa-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_is_predicted": "1",
+      "salary_max": 88132.67,
+      "id": "6002711555",
+      "longitude": -97.764294,
+      "created": "2026-12-13T11:47:13Z"
+    },
+    {
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "salary_is_predicted": "1",
+      "salary_min": 165293.38,
+      "description": "Our Deloitte AI & Engineering team to transform technology platforms, drive innovation, and help make a significant impact on our clients' success. You'll work alongside talented professionals reimagining and reengineering operations and processes that are critical to businesses. Your contributions can help clients improve financial performance, accelerate new digital ventures, and fuel growth through innovation. Work You'll Do  Work with Appian platform essentials to delivery scalable solution\u2026",
+      "longitude": -97.764294,
+      "created": "2026-12-13T11:44:13Z",
+      "salary_max": 165293.38,
+      "id": "6002709254",
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002709254?utm_medium=api&utm_source=fc2b069c",
+      "title": "Appian Architect - Software Engineer",
+      "company": {
+        "display_name": "Deloitte",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ]
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNzA5MjU0In0.JpV2gfn-ogOYEcGhixoR4dB6sBb71h2tt14xNsT_kVA"
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNzA5MjQ2In0.AiGiNZK14HDitsOCIPfZLZerWehchnvlwGxHjz_PtSg",
+      "title": "Agentic Delivery Software Engineer III",
+      "company": {
+        "display_name": "Deloitte",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002709246?utm_medium=api&utm_source=fc2b069c",
+      "id": "6002709246",
+      "salary_max": 184997.84,
+      "created": "2026-12-13T11:44:13Z",
+      "longitude": -97.764294,
+      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
+      "salary_min": 184997.84,
+      "salary_is_predicted": "1",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      }
+    },
+    {
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Deloitte"
+      },
+      "title": "Mobile Developer - Manager - Project, Lead Software Engineer II",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNzA5MDI4In0.cRovPG0w4V9nACvQF3x4WHxckJFGKmgbdd59r2FyCNc",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County"
+      },
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002709028?utm_medium=api&utm_source=fc2b069c",
+      "longitude": -97.764294,
+      "created": "2026-12-13T11:44:02Z",
+      "salary_max": 164500.33,
+      "id": "6002709028",
+      "category": {
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs"
+      },
+      "salary_is_predicted": "1",
+      "salary_min": 164500.33,
+      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026"
+    },
+    {
+      "salary_max": 152206.42,
+      "id": "6002708715",
+      "longitude": -97.764294,
+      "created": "2026-12-13T11:43:39Z",
+      "salary_min": 152206.42,
+      "description": "Our Deloitte AI & Engineering team to transform technology platforms, drive innovation, and help make a significant impact on our clients' success. You'll work alongside talented professionals reimagining and reengineering operations and processes that are critical to businesses. Your contributions can help clients improve financial performance, accelerate new digital ventures, and fuel growth through innovation. Work You'll Do  Work with Appian platform essentials to delivery scalable solution\u2026",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_is_predicted": "1",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjcwODcxNSIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.Hv9BkIULLJixOiK5KyNPv7OFi2E52AciixLJM8CeJQE",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County"
+      },
+      "title": "Lead Appian Software Engineer",
+      "company": {
+        "display_name": "Deloitte",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002708715?utm_medium=api&utm_source=fc2b069c"
+    },
+    {
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002708624?utm_medium=api&utm_source=fc2b069c",
+      "title": "Senior AWS Forward Deployed Engineer - GPS",
+      "company": {
+        "display_name": "Deloitte",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNzA4NjI0In0.nfDgUqJneGsquC-FoTVJ8Tu3AJ7_1ArbWVtHUZu1eTk",
+      "salary_is_predicted": "1",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "description": "Our Deloitte AI & Engineering team works to transform technology platforms, drive innovation, and help make a significant impact on our clients' success. You'll work alongside talented professionals reimagining and reengineering operations and processes that are critical to businesses. Your contributions can help clients improve financial performance, accelerate new digital ventures, and fuel growth through innovation. Work you'll do As a Senior AWS FDE, you will work side by side with senior f\u2026",
+      "salary_min": 216957.86,
+      "created": "2026-12-13T11:43:30Z",
+      "longitude": -97.764294,
+      "id": "6002708624",
+      "salary_max": 216957.86
+    },
+    {
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNzA4MDQyIn0.gSrBGe8m5AAg41KPmVV5PrCuzxVHx977d-n9Iu5Bgzs",
+      "title": "Sr. Java Developer",
+      "company": {
+        "display_name": "Charles Schwab",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002708042?utm_medium=api&utm_source=fc2b069c",
+      "salary_max": 188075.89,
+      "id": "6002708042",
+      "longitude": -97.764294,
+      "created": "2026-12-13T11:42:49Z",
+      "salary_min": 188075.89,
+      "description": "Your opportunity At Schwab, you're empowered to make an impact on your career. Here, innovative thought meets creative problem solving, helping us challenge the status quo and transform the finance industry together. We believe in the importance of in-office collaboration and fully intend for the selected candidate for this role to work on site in the specified location(s). Schwab Technology Services delivers innovative, reliable technology solutions that help clients manage their financial fut\u2026",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "salary_is_predicted": "1"
+    },
+    {
+      "longitude": -97.764294,
+      "created": "2026-12-13T11:42:48Z",
+      "salary_max": 134858.73,
+      "id": "6002708023",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "salary_is_predicted": "1",
+      "salary_min": 134858.73,
+      "description": "Your opportunity At Schwab, you're empowered to make an impact on your career. Here, innovative thought meets creative problem solving, helping us challenge the status quo and transform the finance industry together. We believe in the importance of in-office collaboration and fully intend for the selected candidate for this role to work on site in the specified location(s). The Enterprise Risk Engine (ERE) team within Enterprise Middleware & Online Security plays a critical role in protecting S\u2026",
+      "title": "Sr. SDET",
+      "company": {
+        "display_name": "Charles Schwab",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjcwODAyMyIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.nDUWWtxBBvsdiEYFZo_sZ7Rq70HSy-PhLpI7-6SC1TI",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County"
+      },
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002708023?utm_medium=api&utm_source=fc2b069c"
+    },
+    {
+      "created": "2026-12-13T11:42:47Z",
+      "longitude": -97.764294,
+      "id": "6002707984",
+      "salary_max": 216680.78,
+      "salary_is_predicted": "1",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "description": "USA - Remote Full time R25100 As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn't changed - we're here to stop breaches, and we've redefined modern security with the world's most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdS\u2026",
+      "salary_min": 216680.78,
+      "title": "Sr. Software Engineer, MarTech (Remote)",
+      "company": {
+        "display_name": "CrowdStrike",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNzA3OTg0In0.9HPnkhyVf2v7yvwBMLIFKPYlfBwc4_BgXNDKKCOaVvo",
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002707984?utm_medium=api&utm_source=fc2b069c"
+    },
+    {
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "CMTA, Inc"
+      },
+      "title": "Senior Solar Engineer - CMTA Energy Solutions",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ]
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjcwNzM3NSIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.W1Z3ZFgPkHij2h1SUlqnV1NQy3eEnoQGVvrqPyxqNXQ",
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002707375?utm_medium=api&utm_source=fc2b069c",
+      "created": "2026-12-13T11:42:01Z",
+      "longitude": -97.764294,
+      "id": "6002707375",
+      "salary_max": 127530.3,
+      "salary_is_predicted": "1",
+      "category": {
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs"
+      },
+      "description": "CMTA, a Legence company CMTA (https://www.cmta.com/) is one of the fastest growing engineering firms in the U.S., with nationally recognized expertise in sustainable, high-performance building engineering. We are a collaborative, innovative, and energetic team that leverages a data-driven, holistic approach to consulting engineering, performance contracting, and zero energy projects. We focus on finding engineers whose skills and personalities drive them to excel, fostering a workplace that pro\u2026",
+      "salary_min": 127530.3
+    },
+    {
+      "title": "Tax Credits & Incentives Advisory Senior Associate - R&D",
+      "company": {
+        "display_name": "Cherry Bekaert",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjcwNzAxOCIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.24vgRLphh-C2IairbmfaQoRsdgBaEOqMX4EsvR1oga0",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ]
+      },
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002707018?utm_medium=api&utm_source=fc2b069c",
+      "longitude": -97.764294,
+      "created": "2026-12-13T11:41:40Z",
+      "salary_max": 117395.92,
+      "id": "6002707018",
+      "category": {
+        "label": "Accounting & Finance Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "accounting-finance-jobs"
+      },
+      "salary_is_predicted": "1",
+      "salary_min": 117395.92,
+      "description": "Ranked among the largest accounting and consulting firms in the country and consistently recognized as a Great Place to Work (https://www.cbh.com/about/awards-and-recognition/) , Cherry Bekaert delivers innovative advisory, assurance and tax services to our clients. We are proud to foster a collaborative environment focused on enabling your career growth and continuous professional development. Our Tax Credits & Incentives Advisory (https://www.cbh.com/services/tax/tax-credits-incentives-adviso\u2026"
+    },
+    {
+      "id": "6002705688",
+      "salary_max": 100407.54,
+      "created": "2026-12-13T11:40:35Z",
+      "longitude": -97.764294,
+      "description": "Technical Instructor Specialist We Are: Accenture LearnVantage helps organizations transform how their people learn and work. We partner with enterprise clients to design and deliver high-quality, scalable, outcome-driven learning that builds the skills their workforces need. Udacity, now part of Accenture LearnVantage, brings deep expertise in technical upskilling through hands-on, project-based online learning. Together we build learning experiences that help people gain in-demand skills in A\u2026",
+      "salary_min": 100407.54,
+      "salary_is_predicted": "1",
+      "category": {
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjcwNTY4OCIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.kngZ4jW18SJE2_JoZTBK5UIUzt5JFjkptr1m4FwJOW4",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Accenture"
+      },
+      "title": "Technical Instructor Specialist",
+      "redirect_url": "https://www.adzuna.com/details/6002705688?utm_medium=api&utm_source=fc2b069c",
+      "latitude": 30.291229
+    },
+    {
+      "company": {
+        "display_name": "Accenture",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Angular UI/Java Software Engineer 6501062",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNzA1NDIxIn0.P6mLPAhW6al6pI3SA92crOJ1R0CXPIjxtTM3yCtN33Q",
+      "location": {
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ]
+      },
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/6002705421?utm_medium=api&utm_source=fc2b069c",
+      "created": "2026-12-13T11:40:27Z",
+      "longitude": -97.764294,
+      "id": "6002705421",
+      "salary_max": 280786.28,
+      "salary_is_predicted": "1",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      },
+      "description": "Accenture Flex offers you the flexibility of local fixed-duration project-based work powered by Accenture, a leading global professional services company. Accenture is consistently recognized on FORTUNE's 100 Best Companies to Work For and Diversity Inc's Top 50 Companies For Diversity lists. As an Accenture Flex employee, you will apply your skills and experience to help drive business transformation for leading organizations and communities. In addition to delivering innovative solutions for \u2026",
+      "salary_min": 280786.28
+    },
+    {
+      "latitude": 30.272921,
+      "title": "Senior Lab Equipment Tech - Temp to Hire",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjY1NDM4NSIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.x6qAKmHj24I9NWL7KkdAfLlJ93FAVVHpEx2nmkEUBDE",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 97392.41,
+      "created": "2026-12-13T09:32:42Z",
+      "salary_max": 97392.41,
+      "redirect_url": "https://www.adzuna.com/details/6002654385?utm_medium=api&utm_source=fc2b069c",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Natera"
+      },
+      "contract_type": "contract",
+      "salary_is_predicted": "1",
+      "category": {
+        "tag": "healthcare-nursing-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Healthcare & Nursing Jobs"
+      },
+      "description": "The Senior Lab Equipment Technician supports the CQV (Commissioning, Qualification, and Validation) team by maintaining, calibrating, and troubleshooting laboratory equipment used in genetic testing. This entry-level role is ideal for individuals with a strong attention to detail and an interest in laboratory operations, equipment maintenance, and regulatory compliance. OUR OPPORTUNITY Natera\u2122 is a global leader in cell-free DNA (cfDNA) testing, dedicated to oncology, women\u2019s health, and organ \u2026",
+      "longitude": -97.744386,
+      "id": "6002654385"
+    },
+    {
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNjM3ODc0In0.6e8WqwgZTNgB1sT-SYP2HetS9yBZYgWkYp6wzQMxosQ",
+      "company": {
+        "display_name": "Vay",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Senior Backend Engineer",
+      "latitude": 30.272921,
+      "redirect_url": "https://www.adzuna.com/details/6002637874?utm_medium=api&utm_source=fc2b069c",
+      "id": "6002637874",
+      "salary_max": 20800,
+      "created": "2026-12-13T09:17:06Z",
+      "longitude": -97.744386,
+      "description": "Ever imagined saying, \u201cI helped launch the future of transportation\u201d? We\u2019re rewriting the rules of urban mobility. At Vay, customers tap a button and a car arrives - with no one inside - powered by our world-first Remote Driving technology on real public streets. We\u2019re live in Las Vegas and scaling fast, powered by a strategic investment of up to $410 million from Grab . Our mission is simple: replace private car ownership with a faster, cleaner, door-to-door mobility model. If you want to buil\u2026",
+      "salary_min": 20800,
+      "salary_is_predicted": "0",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      }
+    },
+    {
+      "created": "2026-12-13T08:52:39Z",
+      "salary_max": 178350,
+      "salary_min": 122800,
+      "title": "Senior Data Engineer",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNjA5MzQ3In0.KNF4ItJzy661zYd3g38-7fZcjWVpCcoq7pdg29VknNQ",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "latitude": 30.272921,
+      "longitude": -97.744386,
+      "id": "6002609347",
+      "salary_is_predicted": "0",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      },
+      "description": "Job Description This role is categorized as hybrid. This means the successful candidate is expected to report to Warren Global Technical Center or Austin Technical Center three times per week, at minimum [or other frequency dictated by the business if more than 3 days]. The Role Join our Manufacturing Vehicle, Propulsion, and Product Quality Engineering team, responsible for ideating, incubating, and delivering new data solutions for Manufacturing Vehicle, Propulsion and quality for enterprise \u2026",
+      "company": {
+        "display_name": "GM",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "contract_time": "full_time",
+      "redirect_url": "https://www.adzuna.com/details/6002609347?utm_medium=api&utm_source=fc2b069c"
+    },
+    {
+      "longitude": -97.708694,
+      "id": "6002542882",
+      "salary_is_predicted": "1",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "description": "Description Role Summary Accruent is seeking an Associate Software Engineer to help build and modernize SaaS software using AI-native engineering practices. This role is designed for an early-career or transitioning Software Engineer who is ready to use approved AI tools as the primary mechanism for delivering production software. As an Associate Software Engineer, you will work across Accruent product teams and shared engineering initiatives to turn well-scoped requirements, defects, tests, an\u2026",
+      "company": {
+        "display_name": "Fortive",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "contract_time": "full_time",
+      "redirect_url": "https://www.adzuna.com/details/6002542882?utm_medium=api&utm_source=fc2b069c",
+      "created": "2026-12-13T08:15:34Z",
+      "salary_max": 121083.08,
+      "salary_min": 121083.08,
+      "title": "Associate Software Engineer",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Balcones"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Balcones, Travis County"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjU0Mjg4MiIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.XXatn-nj2yMArMPZ4e0aGBOVLwXiR5nSTw7F1SaLf4M",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "latitude": 30.377566
+    },
+    {
+      "description": "About Base Base is America\u2019s next-generation power company. We\u2019re rebuilding the foundation of modern civilization\u2013electricity\u2013by deploying a vast network of distributed batteries that is transforming today\u2019s fragile, centralized grid into a resilient and abundant system. We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time. About the Role Base is hiring a Hardware Systems Integration Engineer to make our batteries, inverters, and\u2026",
+      "category": {
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs"
+      },
+      "salary_is_predicted": "1",
+      "id": "6002532627",
+      "longitude": -97.744386,
+      "redirect_url": "https://www.adzuna.com/details/6002532627?utm_medium=api&utm_source=fc2b069c",
+      "contract_time": "full_time",
+      "company": {
+        "display_name": "Base Power Company",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "salary_min": 173751.61,
+      "salary_max": 173751.61,
+      "created": "2026-12-13T08:04:35Z",
+      "latitude": 30.272921,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjUzMjYyNyIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.ruywvxtsBsmhBynsIs7VbFSljX1yHjQGgfyb4hUc0v8",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "title": "Hardware Systems Integration Engineer"
+    },
+    {
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "company": {
+        "display_name": "Amazon",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.com/land/ad/6002496828?se=9MjEFq738RGTMsiKHBEEOA&utm_medium=api&utm_source=fc2b069c&v=F8EC22F9C735DD925572F2085FA206CAB795D15B",
+      "id": "6002496828",
+      "longitude": -97.744386,
+      "description": "Amazon Leo is Amazon\u2019s low Earth orbit satellite broadband network. Its mission is to deliver fast, reliable internet to customers and communities around the world, and we\u2019ve designed the system with the capacity, flexibility, and performance to serve a wide range of customers, from individual households to schools, hospitals, businesses, government agencies, and other organizations operating in locations without reliable connectivity. The Leo team is looking for a Sr.Technical Program Manager \u2026",
+      "salary_is_predicted": "0",
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjQ5NjgyOCIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.9v2hYOCqmAPaui1BZQPFOv9X7aeNy_BjrP3mrCdBENQ",
+      "title": "Sr.Technical Program Manager, Customer Terminals",
+      "latitude": 30.272921,
+      "salary_max": 201200,
+      "created": "2026-12-13T07:45:33Z",
+      "salary_min": 148700
+    },
+    {
+      "salary_is_predicted": "0",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "description": "About Neuralink: We are creating devices that enable a bi-directional interface with the brain. These devices allow us to restore movement to the paralyzed, restore sight to the blind, and revolutionize how humans interact with their digital world. Job Description and Responsibilities: As a BCI Clinical Field Engineer, you\u2019ll collaborate with software engineers, neuroengineers, animal trainers, mechanical engineers, and clinical team members to develop the next-generation human Brain-Computer I\u2026",
+      "longitude": -97.744386,
+      "id": "6002496191",
+      "redirect_url": "https://www.adzuna.com/details/6002496191?utm_medium=api&utm_source=fc2b069c",
+      "company": {
+        "display_name": "Neuralink",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "contract_time": "full_time",
+      "salary_min": 68000,
+      "created": "2026-12-13T07:44:05Z",
+      "salary_max": 114000,
+      "latitude": 30.272921,
+      "title": "BCI Field Engineer",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNDk2MTkxIn0.oKot6pbQkkiYhF4rkL31aKwuJBfyIt2sX0vGrPccJIs",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "title": "Tax Credits & Incentives Advisory Senior Associate - R&D",
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjQ4OTQ2MSIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.bxIzcojpReRcrSf1LlY0azw8lNd4afOJ1BUD59pSgHA",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "latitude": 30.272921,
+      "created": "2026-12-13T07:33:14Z",
+      "salary_max": 123100,
+      "salary_min": 83700,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Cherry Bekaert"
+      },
+      "contract_time": "full_time",
+      "redirect_url": "https://www.adzuna.com/details/6002489461?utm_medium=api&utm_source=fc2b069c",
+      "longitude": -97.744386,
+      "id": "6002489461",
+      "salary_is_predicted": "0",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "accounting-finance-jobs",
+        "label": "Accounting & Finance Jobs"
+      },
+      "description": "Ranked among the largest accounting and consulting firms in the country and consistently recognized as a Great Place to Work , Cherry Bekaert delivers innovative advisory, assurance and tax services to our clients. We are proud to foster a collaborative environment focused on enabling your career growth and continuous professional development. Our Tax Credits & Incentives Advisory team is looking for an R&D Senior Associate with a background in R&D Tax Credit consulting services. The R&D Senior\u2026"
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/land/ad/6002467849?se=9MjEFq738RGTMsiKHBEEOA&utm_medium=api&utm_source=fc2b069c&v=E6B7E4FEA2DEEAB727558CD27CF9A466B4DA5327",
+      "contract_time": "full_time",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Amazon"
+      },
+      "description": "We are looking for a System Development Manager to build the team and the enterprise systems that support sales, service, and field operations for our next-generation robotics products. You will join a divisional IT and enterprise systems team that owns the business systems for a growing robotics organization, from ERP and engineering applications to manufacturing and customer-facing systems. You will lead a team of engineers and own the sales and service systems stack end to end, from CRM and \u2026",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "salary_is_predicted": "0",
+      "id": "6002467849",
+      "longitude": -97.744386,
+      "latitude": 30.272921,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjQ2Nzg0OSIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.vEIxp56G9F0I6nT0iO6VMvR3PuTG8hJxpmQi7eMotjk",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "System Development Manager, Sales & FS",
+      "salary_min": 166300,
+      "salary_max": 225000,
+      "created": "2026-12-13T07:04:30Z"
+    },
+    {
+      "salary_max": 141244.5,
+      "id": "6002449479",
+      "longitude": -97.744386,
+      "created": "2026-12-13T06:43:15Z",
+      "salary_min": 141244.5,
+      "description": "Job Description Date Posted: 2026-12-01\\n Country: United States of America \\n Location: US-AZ-TUCSON-800 ~ 1151 E Hermans Rd ~ BLDG 800 \\n Position Role Type: Unspecified \\n U.S. Citizen, U.S. Person, or Immigration Status Requirements: The ability to obtain and maintain a U.S. government issued security clearance is required.\u200b U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance \\n Security Clearance Type: DoD Clearance: Secret \\n Security Clearance Status\u2026",
+      "category": {
+        "label": "Accounting & Finance Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "accounting-finance-jobs"
+      },
+      "salary_is_predicted": "1",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNDQ5NDc5In0.OU21bdw9JIknpm42AuVkaPCIMIFv_23loBa78zW5mv4",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "title": "Senior Systems Security Engineer - Anti-Tamper / Program Protection",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Raytheon"
+      },
+      "latitude": 30.272921,
+      "redirect_url": "https://www.adzuna.com/land/ad/6002449479?se=9MjEFq738RGTMsiKHBEEOA&utm_medium=api&utm_source=fc2b069c&v=DB39A7E67D5BBEFB2B372324098E456219984BC5"
+    },
+    {
+      "salary_min": 174000,
+      "created": "2026-12-13T06:37:59Z",
+      "salary_max": 252000,
+      "latitude": 30.272921,
+      "title": "Senior Security Engineer, Data Security and Supply Chain",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNDQ1MjgyIn0.sCU_-TC5W1KjMS3um7kbyjsFtHE7cPhZU8VOd-VuPUA",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "salary_is_predicted": "0",
+      "description": "info_outline X In most instances, this position requires in-person interviews as part of the hiring process. Minimum qualifications: Bachelor's degree or equivalent practical experience. 5 years of experience with security assessments or security design reviews or threat modeling. 5 years of coding experience in one or more general purpose languages. 3 years of data center security experience. Experience with program management and stakeholder management to lead security engagements. Preferred \u2026",
+      "longitude": -97.744386,
+      "id": "6002445282",
+      "redirect_url": "https://www.adzuna.com/land/ad/6002445282?se=9MjEFq738RGTMsiKHBEEOA&utm_medium=api&utm_source=fc2b069c&v=915C6CE68167A7A260DCA50AE3A6445E1E366DA6",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Google"
+      },
+      "contract_time": "full_time"
+    },
+    {
+      "salary_is_predicted": "1",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "description": "NVIDIA is seeking an outstanding Solutions Architect to join our OEM team and help enterprise customers build solutions with our newest AI software. You will be a trusted technical advisor to our OEM partners and their customers, turning the NVIDIA AI software stack into validated, deployable solutions for generative AI and large language models. You will architect AI applications, build proof-of-concepts, and work hands-on with the models, inference services, and pipelines that take enterprise\u2026",
+      "longitude": -97.744386,
+      "id": "6002443676",
+      "redirect_url": "https://www.adzuna.com/details/6002443676?utm_medium=api&utm_source=fc2b069c",
+      "company": {
+        "display_name": "NVIDIA",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "contract_time": "full_time",
+      "salary_min": 267110.22,
+      "created": "2026-12-13T06:35:14Z",
+      "salary_max": 267110.22,
+      "latitude": 30.272921,
+      "title": "Solutions Architect, AI Software",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjQ0MzY3NiIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.Zh6ATYPXu-sO-9g06kKqCDGtnRpHCcWKOsK666PC8zo",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Oracle Corporation"
+      },
+      "contract_time": "full_time",
+      "redirect_url": "https://www.adzuna.com/details/6002443309?utm_medium=api&utm_source=fc2b069c",
+      "longitude": -97.744386,
+      "id": "6002443309",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "salary_is_predicted": "1",
+      "description": "Job-ID: 338578 Category: Product and Research Location: Austin, TX, United States; Nashville, TN, United States; United States Schedule: Full time Posted: 2026-09-16 Role: Individual Contributor Job Type: Regular Employee Does this position require a security clearance?: No Years: 3 to 5 years Applicants are required to read, write, and speak the following languages: English Oracle Cloud Infrastructure (OCI) is building the next generation of enterprise cloud services at global scale. The OCI D\u2026",
+      "title": "Senior Platform Software Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjQ0MzMwOSIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.z-NQKLbdOso1pMzTnM258zu8gk3Y5sj1hshsAcgPi0E",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "latitude": 30.272921,
+      "created": "2026-12-13T06:35:11Z",
+      "salary_max": 133983.81,
+      "salary_min": 133983.81
+    },
+    {
+      "latitude": 30.272921,
+      "redirect_url": "https://www.adzuna.com/details/6002442977?utm_medium=api&utm_source=fc2b069c",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNDQyOTc3In0.mrdLUVlLOeYWpp_3IVfx2vH0A7Fo0B1Ixsr4DYfU1T8",
+      "title": "Google Gemini Assets and Accelerators Lead",
+      "company": {
+        "display_name": "Accenture",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "salary_min": 220809.5,
+      "description": "We Are Accenture helps the world's leading enterprises reinvent by building their digital core and unleashing the power of AI to create value at speed for organizations across industries. Our strategy is to be the reinvention partner of choice for our clients and lead in the safe, widespread adoption of AI, and to be the most client-focused, AI-enabled, great place to work in the world. We bring together the talent of our approximately 814,000 people with proprietary assets and platforms, deep \u2026",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      },
+      "salary_is_predicted": "1",
+      "salary_max": 220809.5,
+      "id": "6002442977",
+      "longitude": -97.744386,
+      "created": "2026-12-13T06:34:43Z"
+    },
+    {
+      "title": "Director - Agentic AI Development",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjQ0MjkwNiIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.a-VMu4P9QPCsdFgrh0fk0mnG_aFmeutA7BmpAEbqmVI",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "latitude": 30.272921,
+      "created": "2026-12-13T06:34:41Z",
+      "salary_max": 153273.56,
+      "salary_min": 153273.56,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Juniper Networks"
+      },
+      "contract_time": "full_time",
+      "redirect_url": "https://www.adzuna.com/details/6002442906?utm_medium=api&utm_source=fc2b069c",
+      "longitude": -97.744386,
+      "id": "6002442906",
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_is_predicted": "1",
+      "description": "Director - Agentic AI Development Description - Our organization is shaping the future of AI at HP by delivering intelligent, agentic experiences that are deeply integrated into HP PCs and edge devices. We are focused on transforming how users interact with technology through innovative AI-powered capabilities that enhance productivity, simplify workflows, and unlock new possibilities across the device ecosystem. This leadership role is responsible for driving the engineering organization that \u2026"
+    },
+    {
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "NVIDIA"
+      },
+      "contract_time": "full_time",
+      "redirect_url": "https://www.adzuna.com/details/6002442420?utm_medium=api&utm_source=fc2b069c",
+      "longitude": -97.744386,
+      "id": "6002442420",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "salary_is_predicted": "1",
+      "description": "NVIDIA is a pioneer in accelerated computing, known for inventing the GPU and driving breakthroughs in gaming, computer graphics, high-performance computing, and artificial intelligence. Our technology powers everything from generative AI to autonomous systems, and we continue to shape the future of computing through innovation and collaboration. Within this mission, our team, Managed AI Research Superclusters (MARS), builds and scales the infrastructure, platforms, and tools that enable resear\u2026",
+      "title": "Senior Software Engineer, AI Compute Scheduling",
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNDQyNDIwIn0.iQ1TvqW7UcyKmdL0lPP2XQd8MQPltfA_mSih2y6mHjA",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "latitude": 30.272921,
+      "created": "2026-12-13T06:34:35Z",
+      "salary_max": 209600.44,
+      "salary_min": 209600.44
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/details/6002442338?utm_medium=api&utm_source=fc2b069c",
+      "latitude": 30.272921,
+      "title": "Edge & Enterprise System Solution Software Architect",
+      "company": {
+        "display_name": "AMD",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNDQyMzM4In0.OG4RVLcUO803Xc5YJpVmIZQdSyaAG19Q1Dm9HzxGSUs",
+      "salary_is_predicted": "1",
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "description": "ADVANCE YOUR CAREER. ADVANCE THE WORLD. At AMD, we believe technology has the power to solve the world\u2019s most important challenges. From advancing healthcare and scientific discovery to powering AI and the technologies people rely on every day, innovation at AMD is shaping the future. Whether you\u2019re designing next-gen processors, enabling AI breakthroughs, or bringing leading edge products to market, every role at AMD contributes to something bigger \u2014 technology that moves the world forward. Jo\u2026",
+      "salary_min": 224601.83,
+      "created": "2026-12-13T06:34:32Z",
+      "longitude": -97.744386,
+      "id": "6002442338",
+      "salary_max": 224601.83
+    },
+    {
+      "salary_max": 104997.74,
+      "created": "2026-12-13T06:34:32Z",
+      "salary_min": 104997.74,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNDQyMzIzIn0.ViMrq4E9SzrII018Cr5_PRtZo233-jNKrBzR-HB30Bk",
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Production Solutions \u2013 Technical Pre-Sales Engineer",
+      "latitude": 30.272921,
+      "id": "6002442323",
+      "longitude": -97.744386,
+      "description": "Job Description Responsibilities: Production Solutions \u2013 Technical Pre-Sales Engineer About the Role Join Advantest as a Production Solutions \u2013 Technical Pre-Sales Engineer, bridging advanced semiconductor test technology, software solutions, and customer business needs. In this customer-facing role, you will work with semiconductor customers to understand production challenges, develop tailored software solutions, and support successful deployment across their test environments. As a trusted t\u2026",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "salary_is_predicted": "1",
+      "contract_time": "full_time",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Advantest"
+      },
+      "redirect_url": "https://www.adzuna.com/details/6002442323?utm_medium=api&utm_source=fc2b069c"
+    },
+    {
+      "title": "Senior Compiler Engineer \u2013 GPU Compute",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwMjQ0MjA4MyIsInMiOiI5TWpFRnE3MzhSR1RNc2lLSEJFRU9BIn0.9a0c3s_1AIaVbNRXGZmf9OOKeAaI7NFt26ZrsaAkz3I",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County"
+      },
+      "latitude": 30.272921,
+      "created": "2026-12-13T06:34:29Z",
+      "salary_max": 247359.06,
+      "salary_min": 247359.06,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "NVIDIA"
+      },
+      "contract_time": "full_time",
+      "redirect_url": "https://www.adzuna.com/details/6002442083?utm_medium=api&utm_source=fc2b069c",
+      "longitude": -97.744386,
+      "id": "6002442083",
+      "salary_is_predicted": "1",
+      "category": {
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs"
+      },
+      "description": "NVIDIA is dedicated to reinventing accelerated computing. Reinvention requires great technology and amazing people. As an NVIDIAN, you\u2019ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. We are searching for a Senior Compiler Engineer in our GPU Software organization. We deliver features and improvements that help NVIDIA hardware reach its full potential across a growing \u2026"
+    },
+    {
+      "latitude": 30.272921,
+      "redirect_url": "https://www.adzuna.com/details/6002441544?utm_medium=api&utm_source=fc2b069c",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNDQxNTQ0In0.SwK_4wmAJWYSFbVM8kCzkmvWQNiE8VJLNbAFYnN99a4",
+      "title": "Product Development Engineer",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "AMD"
+      },
+      "description": "ADVANCE YOUR CAREER. ADVANCE THE WORLD. At AMD, we believe technology has the power to solve the world\u2019s most important challenges. From advancing healthcare and scientific discovery to powering AI and the technologies people rely on every day, innovation at AMD is shaping the future. Whether you\u2019re designing next-gen processors, enabling AI breakthroughs, or bringing leading edge products to market, every role at AMD contributes to something bigger \u2014 technology that moves the world forward. Jo\u2026",
+      "salary_min": 102300.45,
+      "salary_is_predicted": "1",
+      "category": {
+        "tag": "engineering-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Engineering Jobs"
+      },
+      "id": "6002441544",
+      "salary_max": 102300.45,
+      "created": "2026-12-13T06:34:19Z",
+      "longitude": -97.744386
+    },
+    {
+      "latitude": 30.272921,
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiOU1qRUZxNzM4UkdUTXNpS0hCRUVPQSIsImkiOiI2MDAyNDQxNTQxIn0.1HSjd21J_2G61gCwfi4dik3tYySgTosTchDt_9azcN0",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Principal Applied Scientist",
+      "salary_min": 148510.52,
+      "salary_max": 148510.52,
+      "created": "2026-12-13T06:34:19Z",
+      "redirect_url": "https://www.adzuna.com/details/6002441541?utm_medium=api&utm_source=fc2b069c",
+      "contract_time": "full_time",
+      "company": {
+        "display_name": "Oracle Corporation",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "description": "Job-ID: 344285 Category: Product and Research Location: United States; Seattle, WA, United States; Santa Clara, CA, United States; Austin, TX, United States; Nashville, TN, United States Schedule: Full time Posted: 2026-09-10 Role: Individual Contributor Job Type: Regular Employee Does this position require a security clearance?: No Years: 3 to 5 years Applicants are required to read, write, and speak the following languages: English Independently partners with science, engineering, and product\u2026",
+      "salary_is_predicted": "1",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "id": "6002441541",
+      "longitude": -97.744386
+    }
+  ],
+  "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+  "mean": 156104.99,
+  "count": 1084
+}

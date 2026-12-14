@@ -38,7 +38,7 @@ def render_brief_markdown(brief: MarketBrief) -> str:
         [
             "",
             "## Recommendations (Joveo Campaign & JD Readiness)",
-            f"- **Suggested Job Title:** `{r.suggested_job_title}` (seen in {r.suggested_title_posting_count} postings)",
+            f"- **Suggested Job Title:** `{r.suggested_job_title}` (seen in {r.suggested_title_posting_count} {'posting' if r.suggested_title_posting_count == 1 else 'postings'})",
             f"- **Recommended Salary Band:** {r.salary_band_text}",
             f"- **Top Skills to Lead With:** {', '.join(r.top_skills_to_lead_with) if r.top_skills_to_lead_with else 'N/A'}",
             f"- **CSM Campaign Takeaways:** {r.csm_campaign_takeaways}",

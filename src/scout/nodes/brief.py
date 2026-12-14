@@ -276,7 +276,7 @@ def validate_brief_node(state: ScoutState) -> dict[str, Any]:
     count_map = {
         "demand": metrics.relevant_count,
         "competition": metrics.relevant_count,
-        "compensation": metrics.disclosed_salary_count,
+        "compensation": len(metrics.salary_posting_ids),
         "skills": metrics.relevant_count,
     }
     ids_map = {

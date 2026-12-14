@@ -35,7 +35,11 @@ def compute_title_and_csm_signals(
         if cleaned:
             title_counts[cleaned] += 1
 
-    ranked = title_counts.most_common(5)
+    # Break equal-count ties toward clean, non-compound, concise real titles
+    ranked = sorted(
+        title_counts.items(),
+        key=lambda item: (-item[1], "/" in item[0] or "(" in item[0], len(item[0]), item[0]),
+    )[:5]
     top_titles = [TitleStat(title=t, count=c, share=round(c / n, 4)) for t, c in ranked]
     suggested_title = ranked[0][0] if ranked else None
     suggested_count = ranked[0][1] if ranked else 0

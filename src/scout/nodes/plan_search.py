@@ -26,13 +26,14 @@ def _city_aliases(location: str) -> list[str]:
 def plan_search_node(state: ScoutState, *, llm_override: Any | None = None) -> dict[str, Any]:
     """Create initial SearchPlan from resolved_request."""
     resolved = state["resolved_request"]
+    raw_target = state["request"].target_postings or DEFAULT_TARGET_POSTINGS
     prompt = (
         f"Resolved role: {resolved.role}\n"
         f"Location: {resolved.location}\n"
         f"Country code: {resolved.country_code}\n"
         f"Seniority: {resolved.seniority or 'any'}\n"
         f"Work mode: {resolved.work_mode}\n"
-        f"Target postings: {DEFAULT_TARGET_POSTINGS}\n"
+        f"Target postings: {raw_target}\n"
     )
     plan, usage, llm_notes = invoke_structured_with_fallback(
         SearchPlan,
@@ -41,7 +42,7 @@ def plan_search_node(state: ScoutState, *, llm_override: Any | None = None) -> d
         llm_override=llm_override,
     )
     plan.country_code = resolved.country_code
-    plan.target_postings = min(max(plan.target_postings, DEFAULT_TARGET_POSTINGS), 400)
+    plan.target_postings = min(max(raw_target, 10), 400)
     plan.broaden_level = 0
 
     for alias in _city_aliases(resolved.location):

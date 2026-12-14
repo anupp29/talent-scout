@@ -1,0 +1,476 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The hiring market for the Data Analyst role in Bangalore currently exhibits a relevant volume of 44 analysed postings. Compensation data is available across multiple listings with a median of INR 925,000 (9.2 LPA).",
+  "insights": [
+    {
+      "id": "demand_volume",
+      "category": "demand",
+      "statement": "Market analysis identified 44 relevant postings for Data Analyst across 44 distinct employers in Bangalore.",
+      "confidence": "High",
+      "posting_count": 44,
+      "posting_ids": [
+        "5955041425",
+        "5918133861",
+        "5983734064",
+        "5969568911",
+        "5146507084",
+        "5744868780",
+        "1712428599",
+        "5989783492",
+        "2853927974",
+        "5987239980",
+        "4715697356",
+        "2539490267",
+        "5681009000",
+        "5706462425",
+        "4344578568",
+        "5852342307",
+        "5972370915",
+        "1762829126",
+        "5889572874",
+        "2572832371",
+        "2635526340",
+        "5879561813",
+        "5522126592",
+        "4801558701",
+        "5935580888",
+        "5982300432",
+        "2830210357",
+        "5964774530",
+        "6000805227",
+        "6002220974",
+        "6001461608",
+        "2177266370",
+        "4801598617",
+        "3679469504",
+        "1171507526",
+        "1186010488",
+        "2577819167",
+        "2653476396",
+        "3801594068",
+        "1171509599",
+        "5531896486",
+        "5314053973",
+        "4282822424",
+        "5903797679"
+      ],
+      "caveat": null
+    },
+    {
+      "id": "compensation_band",
+      "category": "compensation",
+      "statement": "Reported salaries span INR 675,000 (6.8 LPA) to INR 1,387,500 (13.9 LPA) / annual with a median level of INR 925,000 (9.2 LPA).",
+      "confidence": "Medium",
+      "posting_count": 22,
+      "posting_ids": [
+        "5903797679",
+        "1186010488",
+        "4344578568",
+        "1762829126",
+        "5889572874",
+        "1171509599",
+        "1712428599",
+        "1171507526",
+        "2635526340",
+        "3679469504",
+        "5955041425",
+        "5531896486",
+        "5314053973",
+        "2853927974",
+        "2577819167",
+        "4715697356",
+        "5918133861",
+        "2830210357",
+        "2177266370",
+        "2653476396",
+        "2572832371",
+        "3801594068"
+      ],
+      "caveat": "Compensation confidence is Medium due to partial disclosure rates."
+    },
+    {
+      "id": "top_skills",
+      "category": "skills",
+      "statement": "The most frequently requested technical skills for this role are SQL (27%), Python (16%), and Power BI (9%).",
+      "confidence": "High",
+      "posting_count": 44,
+      "posting_ids": [
+        "5955041425",
+        "5918133861",
+        "5983734064",
+        "5969568911",
+        "5146507084",
+        "5744868780",
+        "1712428599",
+        "5989783492",
+        "2853927974",
+        "5987239980",
+        "4715697356",
+        "2539490267",
+        "5681009000",
+        "5706462425",
+        "4344578568",
+        "5852342307",
+        "5972370915",
+        "1762829126",
+        "5889572874",
+        "2572832371",
+        "2635526340",
+        "5879561813",
+        "5522126592",
+        "4801558701",
+        "5935580888",
+        "5982300432",
+        "2830210357",
+        "5964774530",
+        "6000805227",
+        "6002220974",
+        "6001461608",
+        "2177266370",
+        "4801598617",
+        "3679469504",
+        "1171507526",
+        "1186010488",
+        "2577819167",
+        "2653476396",
+        "3801594068",
+        "1171509599",
+        "5531896486",
+        "5314053973",
+        "4282822424",
+        "5903797679"
+      ],
+      "caveat": null
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "suggested_title_posting_count": 43,
+    "salary_band_available": true,
+    "salary_band_text": "INR 675,000 (6.8 LPA) to INR 1,387,500 (13.9 LPA) / annual",
+    "salary_p25": 675000.0,
+    "salary_median": 925000.0,
+    "salary_p75": 1387500.0,
+    "salary_currency": "INR",
+    "salary_period": "annual",
+    "top_skills_to_lead_with": [
+      "SQL",
+      "Python",
+      "Power BI",
+      "Excel",
+      "Alteryx"
+    ],
+    "csm_campaign_takeaways": "High title clustering led by Data Analyst allows the use of standard titles verbatim for optimal job board taxonomy matching. High pay transparency means candidates expect upfront pay ranges, and fragmented employer demand indicates broad publisher distribution will perform steadily.",
+    "practical_next_step": "Ensure the job description explicitly mentions key technical requirements such as SQL (27%) and Python (16%) to improve candidate matching."
+  },
+  "hiring_outlook": {
+    "label": "Favourable",
+    "reason": "The hiring outlook is classified as Favourable based on current market activity and demand indicators.",
+    "demand_pressure_score": 1,
+    "stringency_score": 0
+  },
+  "metrics": {
+    "api_total_matches": 639,
+    "postings_fetched": 50,
+    "postings_deduped": 44,
+    "postings_analysed": 44,
+    "relevant_count": 44,
+    "duplicate_rate": 0.12,
+    "within_7d_count": 3,
+    "within_7d_share": 0.0682,
+    "within_14d_count": 6,
+    "within_14d_share": 0.1364,
+    "within_30d_count": 9,
+    "within_30d_share": 0.2045,
+    "median_age_days": 444.4,
+    "distinct_employers": 44,
+    "top_employers": [
+      {
+        "name": "Rentomojo",
+        "count": 1,
+        "share": 0.0227
+      },
+      {
+        "name": "GreedyGame",
+        "count": 1,
+        "share": 0.0227
+      },
+      {
+        "name": "Smiths Detection",
+        "count": 1,
+        "share": 0.0227
+      },
+      {
+        "name": "Eurofins GSC IT DC",
+        "count": 1,
+        "share": 0.0227
+      },
+      {
+        "name": "Amicus Therapeutics",
+        "count": 1,
+        "share": 0.0227
+      },
+      {
+        "name": "Amicus India",
+        "count": 1,
+        "share": 0.0227
+      },
+      {
+        "name": "Namaste Credit",
+        "count": 1,
+        "share": 0.0227
+      },
+      {
+        "name": "India’s first online school",
+        "count": 1,
+        "share": 0.0227
+      },
+      {
+        "name": "Multi Recruit",
+        "count": 1,
+        "share": 0.0227
+      },
+      {
+        "name": "ascendion",
+        "count": 1,
+        "share": 0.0227
+      }
+    ],
+    "top_3_employer_share": 0.0682,
+    "disclosed_salary_count": 23,
+    "predicted_only_salary_count": 0,
+    "unclassifiable_salary_count": 0,
+    "salary_outliers_excluded": 1,
+    "salary_disclosure_rate": 0.5227,
+    "salary_currency": "INR",
+    "salary_period": "annual",
+    "salary_p25": 675000.0,
+    "salary_median": 925000.0,
+    "salary_p75": 1387500.0,
+    "salary_spread": 0.7703,
+    "fx_converted": false,
+    "fx_note": null,
+    "top_skills": [
+      {
+        "name": "SQL",
+        "category": "technical",
+        "count": 12,
+        "share": 0.2727
+      },
+      {
+        "name": "Python",
+        "category": "technical",
+        "count": 7,
+        "share": 0.1591
+      },
+      {
+        "name": "Power BI",
+        "category": "tool",
+        "count": 4,
+        "share": 0.0909
+      },
+      {
+        "name": "Excel",
+        "category": "tool",
+        "count": 3,
+        "share": 0.0682
+      },
+      {
+        "name": "Alteryx",
+        "category": "technical",
+        "count": 2,
+        "share": 0.0455
+      },
+      {
+        "name": "Hadoop",
+        "category": "technical",
+        "count": 2,
+        "share": 0.0455
+      },
+      {
+        "name": "Hive",
+        "category": "technical",
+        "count": 2,
+        "share": 0.0455
+      },
+      {
+        "name": "BigQuery",
+        "category": "tool",
+        "count": 2,
+        "share": 0.0455
+      },
+      {
+        "name": "Tableau",
+        "category": "tool",
+        "count": 2,
+        "share": 0.0455
+      },
+      {
+        "name": "DAX",
+        "category": "technical",
+        "count": 1,
+        "share": 0.0227
+      },
+      {
+        "name": "NumPy",
+        "category": "technical",
+        "count": 1,
+        "share": 0.0227
+      },
+      {
+        "name": "Pandas",
+        "category": "technical",
+        "count": 1,
+        "share": 0.0227
+      }
+    ],
+    "median_skills_per_posting": 0.0,
+    "senior_share": 0.0227,
+    "top_titles": [
+      {
+        "title": "Data Analyst",
+        "count": 43,
+        "share": 0.9773
+      },
+      {
+        "title": "Data analyst",
+        "count": 1,
+        "share": 0.0227
+      }
+    ],
+    "suggested_title": "Data Analyst",
+    "suggested_title_count": 43,
+    "csm_signals": {
+      "title_standardisation_share": 1.0,
+      "title_standardisation_note": "High title clustering (100% across top 3 titles, led by 'Data Analyst'): use the standard title verbatim so programmatic job board search taxonomy matches cleanly.",
+      "pay_transparency_note": "High pay transparency (52% disclosed): candidates expect upfront pay; omitting a salary range risks higher CPA and lower apply completion.",
+      "competition_velocity_note": "Fragmented employer demand (top 3 employers hold 7% of ads; 7% posted in last 7 days): broad publisher distribution should perform steadily."
+    },
+    "demand_pressure_score": 1,
+    "stringency_score": 0,
+    "outlook_label": "Favourable",
+    "demand_confidence": "High",
+    "compensation_confidence": "Medium",
+    "skills_confidence": "High",
+    "data_source": "adzuna",
+    "relevant_posting_ids": [
+      "5955041425",
+      "5918133861",
+      "5983734064",
+      "5969568911",
+      "5146507084",
+      "5744868780",
+      "1712428599",
+      "5989783492",
+      "2853927974",
+      "5987239980",
+      "4715697356",
+      "2539490267",
+      "5681009000",
+      "5706462425",
+      "4344578568",
+      "5852342307",
+      "5972370915",
+      "1762829126",
+      "5889572874",
+      "2572832371",
+      "2635526340",
+      "5879561813",
+      "5522126592",
+      "4801558701",
+      "5935580888",
+      "5982300432",
+      "2830210357",
+      "5964774530",
+      "6000805227",
+      "6002220974",
+      "6001461608",
+      "2177266370",
+      "4801598617",
+      "3679469504",
+      "1171507526",
+      "1186010488",
+      "2577819167",
+      "2653476396",
+      "3801594068",
+      "1171509599",
+      "5531896486",
+      "5314053973",
+      "4282822424",
+      "5903797679"
+    ],
+    "salary_posting_ids": [
+      "5903797679",
+      "1186010488",
+      "4344578568",
+      "1762829126",
+      "5889572874",
+      "1171509599",
+      "1712428599",
+      "1171507526",
+      "2635526340",
+      "3679469504",
+      "5955041425",
+      "5531896486",
+      "5314053973",
+      "2853927974",
+      "2577819167",
+      "4715697356",
+      "5918133861",
+      "2830210357",
+      "2177266370",
+      "2653476396",
+      "2572832371",
+      "3801594068"
+    ]
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "preferences_applied": {},
+    "data_source": "adzuna",
+    "api_total_matches": 639,
+    "postings_fetched": 50,
+    "postings_deduplicated": 44,
+    "postings_analysed": 44,
+    "relevant_postings": 44,
+    "batches_failed": 0,
+    "retries_used": 0,
+    "broadening_steps": [],
+    "assumptions": [],
+    "tool_errors": [],
+    "conversions_applied": [
+      "All disclosed salaries normalised to annual figures (hourly*2080, daily*260, weekly*52, monthly*12)."
+    ],
+    "nodes_visited": [
+      "intake",
+      "assess_clarity",
+      "plan_search",
+      "fetch_agent",
+      "fetch_tools",
+      "fetch_agent",
+      "normalise_dedupe",
+      "extract_batch_0",
+      "extract_batch_1",
+      "check_sufficiency",
+      "compute_metrics",
+      "write_brief",
+      "validate_brief",
+      "write_brief",
+      "validate_brief"
+    ],
+    "token_usage": {
+      "input_tokens": 12754,
+      "output_tokens": 4754,
+      "total_tokens": 17508,
+      "estimated_cost_usd": 0.015709,
+      "llm_calls": 7
+    },
+    "limitations": [
+      "Job postings measure active ad demand, not candidate supply; hiring outlook is a heuristic.",
+      "Adzuna descriptions are truncated (~500-char) snippets, so extracted skill counts are conservative lower bounds.",
+      "Sample analysed (44 postings) is a subset of total API matches (639)."
+    ]
+  }
+}
