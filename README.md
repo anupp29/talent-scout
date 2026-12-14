@@ -1,5 +1,7 @@
 # Talent Market Scout Agent
 
+**Live App:** https://talent-scout-joveo.streamlit.app/
+
 A human-in-the-loop LangGraph AI agent that turns a hiring request into an evidence-backed talent market brief a Joveo Customer Success Manager (CSM) can hand directly to a client. It pauses for clarification when a request is ambiguous, gathers real job postings via bound LangChain tools, analyses demand, compensation, and skills in parallel `Send` batches, and computes all statistics deterministically so every number traces back to real postings.
 
 ## Graph Architecture
@@ -110,6 +112,9 @@ Useful flags:
 - `--target-postings 50` — adjust fetch target (`10`–`400`, default `200`)
 
 ### 2. Streamlit Web UI
+
+- **Live Deployed App:** https://talent-scout-joveo.streamlit.app/
+- **Run Locally:**
 
 ```bash
 streamlit run app/streamlit_app.py
