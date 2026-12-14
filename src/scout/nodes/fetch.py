@@ -20,21 +20,26 @@ _TOOL_BY_NAME = {t.name: t for t in ALL_JOB_TOOLS}
 def fetch_agent_node(state: ScoutState, *, llm_override: Any | None = None) -> dict[str, Any]:
     """Model decides which job-search tool calls to invoke within strict call & cap budgets."""
     plan = state["search_plan"]
-    raw_count = len(state.get("raw_postings") or [])
+    raw_postings = list(state.get("raw_postings") or [])
+    raw_count = len(raw_postings)
+    current_round = int(state.get("retry_count", 0)) + 1
+    round_raw_count = sum(1 for p in raw_postings if p.fetch_round == current_round)
     calls_used = int(state.get("tool_calls_in_round", 0))
     messages = list(state.get("fetch_messages") or [])
 
-    # Enforce hard stop budgets in code before invoking model
-    if calls_used >= MAX_TOOL_CALLS_PER_ROUND or raw_count >= min(plan.target_postings, MAX_POSTINGS_CAP):
+    # Enforce hard stop budgets in code before invoking model (using current round count so broaden retries still run)
+    if calls_used >= MAX_TOOL_CALLS_PER_ROUND or raw_count >= MAX_POSTINGS_CAP or round_raw_count >= plan.target_postings:
         stop_msg = AIMessage(
             content=(
-                f"Fetch round complete (raw_postings={raw_count}, tool_calls_in_round={calls_used})."
+                f"Fetch round {current_round} complete (round_postings={round_raw_count}, total_raw={raw_count}, tool_calls_in_round={calls_used})."
             )
         )
         return {
             "fetch_messages": [stop_msg],
             "nodes_visited": ["fetch_agent"],
-            "run_notes": [f"fetch_agent: stopping round (raw_postings={raw_count}, calls_used={calls_used})."],
+            "run_notes": [
+                f"fetch_agent: stopping round {current_round} (round_raw={round_raw_count}, total_raw={raw_count}, calls_used={calls_used})."
+            ],
         }
 
     # If user already routed to public_fallback during clarification, guide tool choice cleanly

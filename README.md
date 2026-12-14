@@ -155,7 +155,7 @@ Each run writes four artifacts (see unedited examples in `samples/`):
 
 ## Evaluation & Measured Run Cost
 
-All 52 unit and graph integration tests (`pytest -v`) and live/replay end-to-end cases pass:
+All 56 unit and graph integration tests (`pytest -v`) and live/replay end-to-end cases pass:
 
 | Case | Input / Setup | Expected Behaviour | Actual Outcome | Status |
 | --- | --- | --- | --- | --- |
@@ -211,7 +211,7 @@ All 52 unit and graph integration tests (`pytest -v`) and live/replay end-to-end
 │   ├── tools/                  # Adzuna @tool, public fallback @tool, backoff retry
 │   ├── cli.py                  # Interactive CLI runner
 │   └── config.py               # Centralised thresholds, market bands, FX table
-├── tests/                      # 52 unit & graph tests (schemas, analysis, tools, HITL, Send, Store)
+├── tests/                      # 56 unit & graph tests (schemas, analysis, tools, HITL, Send, Store)
 ├── run_scout.py                # Root CLI launcher
 ├── requirements.txt
 └── .env.example

@@ -438,3 +438,203 @@ def test_mermaid_diagram_exports():
     assert "assess_clarity" in diagram
     assert "ask_user" in diagram
     assert "extract_batch" in diagram
+
+
+def test_full_graph_264_postings_end_to_end_via_send(tmp_path: Path, monkeypatch):
+    import httpx
+
+    monkeypatch.setenv("ADZUNA_APP_ID", "dummy_id")
+    monkeypatch.setenv("ADZUNA_APP_KEY", "dummy_key")
+    call_i = {"n": 0}
+
+    def large_tool_handler(messages: list[Any]) -> AIMessage:
+        if messages[-1].__class__.__name__ == "ToolMessage" and call_i["n"] >= 6:
+            return AIMessage(content="Fetched 264 postings across 6 pages.")
+        call_i["n"] += 1
+        return AIMessage(
+            content="",
+            tool_calls=[
+                {
+                    "id": f"call_large_{call_i['n']}",
+                    "name": "search_adzuna_jobs",
+                    "args": {"country": "in", "what": "Data Analyst", "where": "Bangalore", "page": call_i["n"]},
+                }
+            ],
+        )
+
+    def mock_adzuna(req: httpx.Request) -> httpx.Response:
+        page = int(str(req.url).split("/search/")[1].split("?")[0])
+        start = (page - 1) * 50
+        results = [
+            {
+                "id": str(20000 + start + idx),
+                "title": f"Data Analyst ({['Core', 'BI', 'Product', 'Growth', 'Ops', 'Risk'][idx % 6]})",
+                "company": {"display_name": f"Employer_{start + idx}"},
+                "location": {"display_name": "Bangalore, Karnataka"},
+                "created": "2026-12-10T10:00:00Z",
+                "salary_min": 800000 + ((start + idx) % 5) * 100000,
+                "salary_max": 1200000 + ((start + idx) % 5) * 100000,
+                "salary_is_predicted": "0",
+                "description": "Data Analyst role needing SQL, Python, Power BI, Excel, and Tableau.",
+                "redirect_url": f"https://adzuna.in/details/{20000 + start + idx}",
+            }
+            for idx in range(44)
+        ]
+        return httpx.Response(200, json={"count": 1500, "results": results})
+
+    client = httpx.Client(transport=httpx.MockTransport(mock_adzuna))
+    tokens = set_replay_override(replay=False, client=client)
+    try:
+        graph, _, _ = build_graph(
+            llm_override=StubLLM(_default_structured, tool_handler=large_tool_handler),
+            output_dir=tmp_path,
+        )
+        res = graph.invoke(
+            {
+                "user_id": "stress",
+                "request": RawRequest(role="Data Analyst", location="Bangalore", target_postings=260),
+            },
+            config={"configurable": {"thread_id": "t_stress_264"}},
+        )
+    finally:
+        clear_replay_override(tokens)
+        client.close()
+
+    assert res["status"] == "completed"
+    assert res["brief"].metrics.postings_analysed == 264
+    assert len([n for n in res["nodes_visited"] if n.startswith("extract_batch_")]) == 7
+    assert res["brief"].hiring_outlook.label in ("Competitive", "Hard to fill")
+
+
+def test_broaden_retry_executes_fresh_fetch_calls_even_when_target_met_in_round_1(tmp_path: Path):
+    import httpx
+
+    monkeypatch_vals = {"ADZUNA_APP_ID": "dummy", "ADZUNA_APP_KEY": "dummy"}
+    import os
+    old_env = {k: os.environ.get(k) for k in monkeypatch_vals}
+    os.environ.update(monkeypatch_vals)
+
+    pages_seen: list[int] = []
+
+    def one_call_per_round_tool(messages: list[Any]) -> AIMessage:
+        if messages[-1].__class__.__name__ == "ToolMessage":
+            return AIMessage(content="Round fetch complete.")
+        round_page = len(pages_seen) + 1
+        return AIMessage(
+            content="",
+            tool_calls=[
+                {
+                    "id": f"r_{round_page}",
+                    "name": "search_adzuna_jobs",
+                    "args": {"country": "in", "what": "Niche Analyst", "where": "Bangalore", "page": round_page},
+                }
+            ],
+        )
+
+    def mock_adzuna(req: httpx.Request) -> httpx.Response:
+        page = int(str(req.url).split("/search/")[1].split("?")[0])
+        pages_seen.append(page)
+        # Return 12 postings per round, only 4 relevant -> round 1 has 4 (<20), round 2 has 8 (<20), round 3 has 12 (<20)
+        results = [
+            {
+                "id": f"niche_{page}_{i}",
+                "title": "Niche Analyst" if i < 4 else "Store Clerk",
+                "company": {"display_name": f"Co_{page}_{i}"},
+                "location": {"display_name": "Bangalore"},
+                "description": "SQL analytics" if i < 4 else "retail store",
+                "redirect_url": f"https://adzuna.in/details/niche_{page}_{i}",
+            }
+            for i in range(12)
+        ]
+        return httpx.Response(200, json={"count": 30, "results": results})
+
+    def niche_rel_structured(schema: type, text: str) -> Any:
+        if schema is BatchExtractionOutput:
+            marker = "<UNTRUSTED_POSTING_DATA>\n"
+            payload = text.split(marker, 1)[1].split("\n</UNTRUSTED_POSTING_DATA>", 1)[0]
+            rows = json.loads(payload)
+            return BatchExtractionOutput(
+                items=[
+                    Extraction(
+                        posting_id=r["posting_id"],
+                        relevant=("Niche Analyst" in r["title"]),
+                        reason="match" if "Niche Analyst" in r["title"] else "off-role",
+                        skills=["SQL"] if "Niche Analyst" in r["title"] else [],
+                    )
+                    for r in rows
+                ]
+            )
+        return _default_structured(schema, text)
+
+    client = httpx.Client(transport=httpx.MockTransport(mock_adzuna))
+    tokens = set_replay_override(replay=False, client=client)
+    try:
+        graph, _, _ = build_graph(
+            llm_override=StubLLM(niche_rel_structured, tool_handler=one_call_per_round_tool),
+            output_dir=tmp_path,
+        )
+        res = graph.invoke(
+            {"user_id": "niche", "request": RawRequest(role="Niche Analyst", location="Bangalore", target_postings=12)},
+            config={"configurable": {"thread_id": "t_broaden_rounds"}},
+        )
+    finally:
+        clear_replay_override(tokens)
+        client.close()
+        for k, v in old_env.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+
+    # Must have fetched across initial + 2 broaden retries = 3 distinct rounds
+    assert pages_seen == [1, 2, 3]
+    assert res["retry_count"] == 2
+    assert res["brief"].metrics.relevant_count == 12
+    assert res["status"] == "completed_partial"
+
+
+def test_validate_brief_triggers_rewrite_on_ungrounded_digit_in_graph(tmp_path: Path):
+    attempts = {"n": 0}
+
+    def bad_then_good_structured(schema: type, text: str) -> Any:
+        if schema is BriefDraft:
+            attempts["n"] += 1
+            if attempts["n"] == 1:
+                return BriefDraft(
+                    summary_template="There are 999 fake openings in {location}.",
+                    insights=[
+                        BriefInsightDraft(id="d", category="demand", metric_key="relevant_count", statement_template="{relevant_count} roles."),
+                        BriefInsightDraft(id="c", category="compensation", metric_key="salary_band", statement_template="{salary_band_text}."),
+                        BriefInsightDraft(id="s", category="skills", metric_key="top_skills", statement_template="{top_skill_1}."),
+                    ],
+                    jd_next_step="Lead with {suggested_title}.",
+                    csm_campaign_note="Use {suggested_title}.",
+                    outlook_reason_template="{outlook_label} market.",
+                )
+        return _default_structured(schema, text)
+
+    graph, _, _ = build_graph(llm_override=StubLLM(bad_then_good_structured), output_dir=tmp_path)
+    tokens = set_replay_override(replay=True)
+    try:
+        res = graph.invoke(
+            {"user_id": "val", "request": RawRequest(role="Data Analyst", location="Bangalore")},
+            config={"configurable": {"thread_id": "t_val_rewrite"}},
+        )
+    finally:
+        clear_replay_override(tokens)
+
+    assert attempts["n"] == 2
+    assert "999" not in res["brief"].summary
+    assert res["brief_rewrite_count"] == 1
+
+
+def test_streamlit_app_imports_and_compiles():
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("streamlit_app", Path("app/streamlit_app.py"))
+    assert spec is not None and spec.loader is not None
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    g, cp, st_store = mod.get_scout_runtime()
+    assert g is not None and cp is not None and st_store is not None
+

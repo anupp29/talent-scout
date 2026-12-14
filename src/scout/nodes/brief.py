@@ -170,9 +170,8 @@ def deterministic_fallback_draft(metrics: Metrics) -> BriefDraft:
         insights=insights,
         jd_next_step="Lead the job description with '{suggested_title}' and highlight {top_skills_list} in the first three bullets.",
         csm_campaign_note=(
-            f"{metrics.csm_signals.title_standardisation_note} "
-            f"{metrics.csm_signals.pay_transparency_note} "
-            f"{metrics.csm_signals.competition_velocity_note}"
+            "Standardise title to '{suggested_title}', benchmark pay transparency ({salary_disclosure_rate_pct} disclosed), "
+            "and calibrate publisher bids around {top_3_employer_share_pct} top-3 employer concentration."
         ),
         outlook_reason_template=(
             "Outlook is {outlook_label} based on {relevant_count} relevant postings across {distinct_employers} employers."

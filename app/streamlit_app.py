@@ -110,7 +110,7 @@ def _render_brief(result: dict) -> None:
         for ins in brief.insights
     }
 
-    d1, d2, d3 = st.columns(3)
+    d1, d2, d3, d4 = st.columns(4)
     d1.download_button("Download brief.md", md_text, file_name="brief.md", mime="text/markdown")
     d2.download_button("Download brief.json", json_text, file_name="brief.json", mime="application/json")
     d3.download_button(
@@ -119,6 +119,16 @@ def _render_brief(result: dict) -> None:
         file_name="evidence.json",
         mime="application/json",
     )
+    if rn.questions_asked:
+        q_lines = [f"# Clarifying Questions: {brief.role} — {brief.location}", ""]
+        for q, a in zip(rn.questions_asked, rn.answers_given):
+            q_lines.append(f"- **Q:** {q}\n  - **A:** {a}")
+        d4.download_button(
+            "Download questions.md",
+            "\n".join(q_lines) + "\n",
+            file_name="questions.md",
+            mime="text/markdown",
+        )
 
 
 def main() -> None:
