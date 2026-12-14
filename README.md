@@ -1,6 +1,6 @@
 # Talent Market Scout Agent
 
-**Live App:** https://talent-scout-joveo.streamlit.app/
+**Live App:** https://talent-scout-joveo.streamlit.app/ · **Agent Running Demo:** [agent_running_demo.mp4](https://github.com/anupp29/talent-scout/blob/main/docs/agent_running_demo.mp4)
 
 A human-in-the-loop LangGraph AI agent that turns a hiring request into an evidence-backed talent market brief a Joveo Customer Success Manager (CSM) can hand directly to a client. It pauses for clarification when a request is ambiguous, gathers real job postings via bound LangChain tools, analyses demand, compensation, and skills in parallel `Send` batches, and computes all statistics deterministically so every number traces back to real postings.
 
@@ -200,6 +200,7 @@ All 56 unit and graph integration tests (`pytest -v`) and live/replay end-to-end
 .
 ├── app/streamlit_app.py        # Streamlit UI (@st.cache_resource HITL runtime)
 ├── docs/
+│   ├── agent_running_demo.mp4  # End-to-end Playwright UI execution recording
 │   ├── architecture_note.md    # Condensed topology & state explanation
 │   ├── data_notes.md           # Empirical Adzuna, fallback & LLM recon findings
 │   └── writeup.md              # 1-page technical write-up
