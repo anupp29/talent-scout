@@ -86,7 +86,7 @@ def _render_brief(result: dict) -> None:
                             st.markdown(f"- `{pid}`")
 
     st.markdown("### Recommendations (Joveo CSM & JD Strategy)")
-    st.markdown(f"- **Suggested Job Title:** `{r.suggested_job_title}` (observed {r.suggested_title_posting_count} times)")
+    st.markdown(f"- **Suggested Job Title:** `{r.suggested_job_title}` (observed {r.suggested_title_posting_count} {'time' if r.suggested_title_posting_count == 1 else 'times'})")
     st.markdown(f"- **Recommended Salary Band:** {r.salary_band_text}")
     st.markdown(f"- **Top Skills to Lead With:** {', '.join(r.top_skills_to_lead_with) or 'N/A'}")
     st.markdown(f"- **CSM Campaign Takeaways:** {r.csm_campaign_takeaways}")

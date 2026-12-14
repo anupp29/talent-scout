@@ -2,8 +2,11 @@
 .env
 .scout_store.json
 
-# Assessment document (prohibited in public repo by assessment rules)
+# Assessment document & internal working checklists (keep public repo clean)
 Joveo_Talent_Agent_Assessment.pdf
+plan.md
+tasks.md
+Talent Market Scout Agent Architecture and Execution Specification.md
 
 # Generated run outputs (keep samples/ tracked)
 outputs/
